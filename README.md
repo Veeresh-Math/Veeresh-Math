@@ -179,6 +179,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0a08,40:1b1814,70:2b2620,100:0c0a08&height=120&section=footer&animation=fadeIn" width="100%" alt="">
 
-<sub>Designed &amp; built by Veeresh Math · design language after <a href="https://github.com/MengTo/threeui">threeui</a> · one palette, one motion system · Dec 2026</sub>
+<sub>Designed &amp; built by Veeresh Math</sub>
 
 </div>
