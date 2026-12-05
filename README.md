@@ -1,103 +1,49 @@
+<!--
+  DESIGN SYSTEM
+  ─────────────────────────────────────────────
+  bg        #06060c   deep space
+  surface   #12101f   card
+  violet    #8b5cf6   primary
+  cyan      #22d3ee   accent
+  magenta   #e879f9   highlight
+  text      #f1f5f9 / #94a3b8
+  motion    first frame = complete picture
+            crossfade > clip
+            one hero animation, rest calm
+-->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero.svg">
+  <img alt="Veeresh Math — AI Engineer and Full-Stack Builder. Open to opportunities." src="./assets/hero.svg" width="100%">
+</picture>
+
 <div align="center">
-
-<!-- GitSkins hero card — animated identity cover -->
-[![Veeresh Math — GitHub profile hero](https://www.gitskins.com/api/section/hero?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
-
-<img src="https://readme-typing-svg.demolab.com?lines=AI+Engineer+%C2%B7+Full-Stack+Builder;Building+agents+that+solve+real-world+problems;TypeScript+%C2%B7+Python+%C2%B7+LLMs;Open+to+internships+%26+collaborations&center=true&width=560&height=50&duration=3200&pause=1400&color=A78BFA&vCenter=true&size=22" alt="Typing headline: AI Engineer, Full-Stack Builder, building agents that solve real-world problems" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
 [![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=8B5CF6&logoWidth=18)](https://github.com/Veeresh-Math)
 [![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=8B5CF6&label=Views)](https://github.com/Veeresh-Math)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1e1b4b,70:4c1d95,100:0d1117&height=140&section=header&animation=fadeIn" width="100%" alt="" />
-
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<div align="center">
+## `$ whoami`
 
-### 📡 Signal Brief
+<img src="./assets/terminal.svg" width="100%" alt="Terminal introduction: Veeresh Math, AI Engineer and Full-Stack Builder. Open to internships, collaborations, and open source.">
 
-| **Role** | **Focus** | **Base** | **Status** |
-|:---:|:---:|:---:|:---:|
-| AI Engineer · Full-Stack | Agentic AI · LLM Apps | 🇮🇳 Karnataka, India | 🟢 Open to work |
-
-</div>
-
-> *"I turn complex problems into simple, usable software — from government-scheme discovery for citizens to multilingual agents that help informal businesses go digital."*
-
----
-
-## 🧭 About Me
-
-```yaml
-who:        Veeresh Math
-builds:     AI-powered products & full-stack web apps
-stack:      TypeScript · Python · Next.js · FastAPI · LLMs
-currently:  Agentic AI · applied ML · product engineering
-shipped:    8 public repos · internships · buildathon entries
-open_to:    AI/ML internships · Full-stack roles · Open-source collabs
-```
-
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## 🚀 Selected Work
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🏛️ 01 — JanMitra
-**AI Scheme Assistant**
-
-Government-scheme discovery assistant that helps citizens find benefits they qualify for.
-
-> Built during **AICTE | IBM SkillsBuild** Data Analytics & AI internship with BharatCares
-
-`Python` `AI` `NLP` `Public Policy`
-
-[**View repo →**](https://github.com/Veeresh-Math/JanMitra-AI-Scheme-Assistant)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛺 02 — Street Vendor Agent
-**Digitalization Agent**
-
-Multilingual agent that makes India's street vendors digitally visible — consultation, scheme navigation, digital tool generation.
-
-`Python` `Agents` `Multilingual` `Social Impact`
-
-[**View repo →**](https://github.com/Veeresh-Math/Street-Vendor-Digitalization-Agent)
-
-</td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/JanMitra-AI-Scheme-Assistant"><img src="./assets/proj-01.svg" width="100%" alt="JanMitra — AI Scheme Assistant. AICTE IBM SkillsBuild internship project."></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/Street-Vendor-Digitalization-Agent"><img src="./assets/proj-02.svg" width="100%" alt="Street Vendor Digitalization Agent — multilingual social-impact agent."></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 💰 03 — Cham.ai
-**Wealth Collective**
-
-AI-powered platform where communities save, invest, and grow together as thriving wealth ecosystems.
-
-`TypeScript` `Next.js` `AI` `Fintech` `MIT`
-
-[**View repo →**](https://github.com/Veeresh-Math/chama-ai)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ 04 — Nexus-Agent
-**Razorpay Buildathon 2026**
-
-Multi-track payment optimization engine — agentic commerce, revenue recovery & finance control.
-
-`TypeScript` `Next.js` `FastAPI` `Payments`
-
-[**View repo →**](https://github.com/Veeresh-Math/Razorpay-Nexus-Agent)
-
-</td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/chama-ai"><img src="./assets/proj-03.svg" width="100%" alt="Cham.ai — AI-powered wealth collective, fintech, MIT licensed."></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/Razorpay-Nexus-Agent"><img src="./assets/proj-04.svg" width="100%" alt="Razorpay Nexus-Agent — Buildathon 2026 multi-track payment engine."></a></td>
 </tr>
 </table>
 
@@ -113,7 +59,28 @@ Multi-track payment optimization engine — agentic commerce, revenue recovery &
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## 🛠️ Technical Arsenal
+
+<img src="./assets/skills.svg" width="100%" alt="Skill bars: Python and AI 92%, TypeScript and React 87%, Agentic AI 89%, Backend 82%, Product UI 80%">
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&logoWidth=16)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&logoWidth=16)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB&logoWidth=16)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white&logoWidth=16)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&logoWidth=16)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&logoWidth=16)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&logoWidth=16)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&logoWidth=16)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&logoWidth=16)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black&logoWidth=16)
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## 📊 Live Signals
 
@@ -125,56 +92,29 @@ Multi-track payment optimization engine — agentic commerce, revenue recovery &
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
-## 🛠️ Technical Toolkit
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&logoWidth=16)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&logoWidth=16)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&logoWidth=16)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white&logoWidth=16)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB&logoWidth=16)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white&logoWidth=16)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white&logoWidth=16)
-
-**Backend & AI**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&logoWidth=16)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&logoWidth=16)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white&logoWidth=16)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white&logoWidth=16)
-
-**Data & Infra**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&logoWidth=16)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&logoWidth=16)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&logoWidth=16)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black&logoWidth=16)
-
-</div>
-
----
-
-## 📈 Consistency Signal
+## 🏔️ Contribution Terrain
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/night.svg">
+  <img alt="3D contribution graph — a year of GitHub activity as a glowing night landscape" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/rainbow.svg" width="100%">
+</picture>
+
+<br/>
 
 ![Activity graph](https://activity-graph.vercel.app/graph?username=Veeresh-Math&theme=github-dark&area=true&hide_border=true&radius=12)
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Veeresh-Math&hide_border=true&radius=12&background=transparent&date_format=j%20M%20Y" alt="Contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Veeresh-Math&hide_border=true&radius=12&background=transparent&date_format=j%20M%20Y" alt="Contribution streak">
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## 🐍 Contribution Trail
 
@@ -185,25 +125,27 @@ Multi-track payment optimization engine — agentic commerce, revenue recovery &
   <img alt="Animated contribution snake eating the contribution graph" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output/github-snake.svg" width="100%" />
 </picture>
 
-<sub>🐍 Updates daily via GitHub Actions</sub>
+<sub>🐍 Regenerates daily · 3D terrain regenerates daily · stats update live</sub>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## 🔗 Connect
 
+<img src="./assets/connect.svg" width="100%" alt="Open to AI/ML internships, full-stack roles, and collaborations. Reach me on LinkedIn.">
+
 <div align="center">
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
 [![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white&logoWidth=18)](https://github.com/Veeresh-Math)
 
-**💬 Currently open to:** AI/ML internships · Full-stack roles · Open-source collaboration
-
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1e1b4b,70:4c1d95,100:0d1117&height=120&section=footer&animation=fadeIn" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06060c,40:1e1b4b,70:4c1d95,100:06060c&height=120&section=footer&animation=fadeIn" width="100%" alt="">
 
-<sub>Veeresh Math · crafted with intent · Dec 2026</sub>
+<sub>Designed &amp; built by Veeresh Math · one palette, one motion system · Dec 2026</sub>
 
 </div>

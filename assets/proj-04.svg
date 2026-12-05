@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230" role="img" aria-label="Razorpay Nexus-Agent project card">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12101f"/>
+      <stop offset="100%" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="nedge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="nnum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <filter id="ng" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="458" height="228" rx="14" fill="url(#nbg)" stroke="url(#nedge)" stroke-width="1.5" stroke-opacity="0.85"/>
+  <rect x="1" y="1" width="458" height="4" rx="2" fill="url(#nedge)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="24" y="56" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="url(#nnum)" filter="url(#ng)">04</text>
+  <text x="78" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Nexus-Agent</text>
+  <text x="78" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#6ee7b7">Razorpay Buildathon 2026</text>
+
+  <text x="24" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Multi-track payment optimization — agentic</text>
+  <text x="24" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">commerce, revenue recovery &amp; finance control.</text>
+
+  <rect x="24" y="142" width="412" height="34" rx="8" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="36" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6ee7b7">★ Razorpay AI Buildathon · 3 tracks shipped</text>
+
+  <g font-family="Consolas, monospace" font-size="11">
+    <rect x="24" y="190" width="84" height="24" rx="12" fill="#1e1b2e" stroke="#3178c6" stroke-opacity="0.6"/>
+    <text x="36" y="206" fill="#67e8f9">TypeScript</text>
+    <rect x="116" y="190" width="72" height="24" rx="12" fill="#1e1b2e" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="130" y="206" fill="#67e8f9">Next.js</text>
+    <rect x="196" y="190" width="70" height="24" rx="12" fill="#1e1b2e" stroke="#009688" stroke-opacity="0.6"/>
+    <text x="208" y="206" fill="#5eead4">FastAPI</text>
+    <rect x="274" y="190" width="84" height="24" rx="12" fill="#1e1b2e" stroke="#8b5cf6" stroke-opacity="0.5"/>
+    <text x="286" y="206" fill="#c4b5fd">Payments</text>
+  </g>
+</svg>

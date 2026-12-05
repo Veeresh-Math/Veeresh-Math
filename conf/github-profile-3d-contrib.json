@@ -1,0 +1,33 @@
+[
+  {
+    "type": "night-view",
+    "fileName": "night.svg",
+    "backgroundColor": "#06060c",
+    "foregroundColor": "#f1f5f9",
+    "strongColor": "#c4b5fd",
+    "weakColor": "#64748b",
+    "radarColor": "#22d3ee",
+    "growingAnimation": true,
+    "contribColors": [
+      "#1e1b2e",
+      "#312e81",
+      "#4c1d95",
+      "#7c3aed",
+      "#a78bfa"
+    ]
+  },
+  {
+    "type": "rainbow",
+    "fileName": "rainbow.svg",
+    "backgroundColor": "#06060c",
+    "foregroundColor": "#f1f5f9",
+    "strongColor": "#67e8f9",
+    "weakColor": "#94a3b8",
+    "radarColor": "#e879f9",
+    "growingAnimation": true,
+    "saturation": "55%",
+    "contribLightness": ["22%", "30%", "38%", "46%", "56%"],
+    "duration": "10s",
+    "hueRatio": -7
+  }
+]

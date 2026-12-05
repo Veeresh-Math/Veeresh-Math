@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" width="960" height="160" role="img" aria-label="Connect with Veeresh Math">
+  <defs>
+    <linearGradient id="cbg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c1a"/>
+      <stop offset="100%" stop-color="#06060c"/>
+    </linearGradient>
+    <linearGradient id="cedge2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="cglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="160" rx="16" fill="url(#cbg2)" stroke="url(#cedge2)" stroke-width="1.5"/>
+  <ellipse cx="800" cy="80" rx="200" ry="90" fill="url(#cglow)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="140" cy="140" rx="160" ry="70" fill="url(#cglow)" opacity="0.5">
+    <animate attributeName="opacity" values="0.5;0.9;0.5" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#67e8f9" letter-spacing="2">LET'S BUILD SOMETHING</text>
+  <text x="40" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f1f5f9">Open to AI/ML internships · Full-stack roles · Collabs</text>
+  <text x="40" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">The best way to reach me is LinkedIn — I actually reply.</text>
+
+  <!-- Buttons -->
+  <g transform="translate(40,132)">
+    <rect width="130" height="0" fill="none"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="640" y="40" width="140" height="40" rx="20" fill="#0A66C2"/>
+    <text x="710" y="65" text-anchor="middle" fill="#ffffff">LinkedIn →</text>
+    <rect x="796" y="40" width="124" height="40" rx="20" fill="#1e1b2e" stroke="#8b5cf6" stroke-opacity="0.7"/>
+    <text x="858" y="65" text-anchor="middle" fill="#c4b5fd">GitHub →</text>
+  </g>
+</svg>
