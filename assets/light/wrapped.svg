@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="GitHub Wrapped 2026 for Veeresh Math">
+  <rect width="960" height="420" rx="14" fill="#dad7cc" stroke="#ddd9cd"/>
+
+  <text x="480" y="54" text-anchor="middle" font-size="13" fill="#77746b" letter-spacing="6">GITHUB WRAPPED</text>
+  <text x="480" y="102" text-anchor="middle" font-size="40" font-weight="700" fill="#131110">2 0 2 6</text>
+  <text x="480" y="130" text-anchor="middle" font-size="13" fill="#256a4b">your year in code, Veeresh</text>
+
+  <g font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace">
+    <rect x="40" y="156" width="200" height="120" rx="9" fill="#ece9e0" stroke="#ddd9cd"/>
+    <text x="140" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#256a4b">35</text>
+    <text x="140" y="246" text-anchor="middle" font-size="12.5" fill="#57544a">contributions</text>
+    <text x="140" y="264" text-anchor="middle" font-size="10.5" fill="#77746b">all-time public</text>
+
+    <rect x="260" y="156" width="200" height="120" rx="9" fill="#ece9e0" stroke="#ddd9cd"/>
+    <text x="360" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#8b5a12">30</text>
+    <text x="360" y="246" text-anchor="middle" font-size="12.5" fill="#57544a">commits</text>
+    <text x="360" y="264" text-anchor="middle" font-size="10.5" fill="#77746b">shipped this year</text>
+
+    <rect x="480" y="156" width="200" height="120" rx="9" fill="#ece9e0" stroke="#ddd9cd"/>
+    <text x="580" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#a24b2a">7</text>
+    <text x="580" y="246" text-anchor="middle" font-size="12.5" fill="#57544a">public repos</text>
+    <text x="580" y="264" text-anchor="middle" font-size="10.5" fill="#77746b">5 original &#183; 1 fork &#183; 1 profile</text>
+
+    <rect x="700" y="156" width="220" height="120" rx="9" fill="#ece9e0" stroke="#ddd9cd"/>
+    <text x="810" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#246a73">2</text>
+    <text x="810" y="246" text-anchor="middle" font-size="12.5" fill="#57544a">stars earned</text>
+    <text x="810" y="264" text-anchor="middle" font-size="10.5" fill="#77746b">from the community</text>
+  </g>
+
+  <text x="40" y="318" font-size="12" fill="#77746b" letter-spacing="2">LANGUAGE SPLIT</text>
+  <g>
+    <rect x="40" y="332" width="880" height="20" rx="5" fill="#f1efe8"/>
+    <path d="M45 332 H440 V352 H45 A5 5 0 0 1 40 347 V337 A5 5 0 0 1 45 332 Z" fill="#256a4b"/>
+    <rect x="440" y="332" width="293" height="20" fill="#8b5a12"/>
+    <path d="M733 332 H915 A5 5 0 0 1 920 337 V347 A5 5 0 0 1 915 352 H733 Z" fill="#a24b2a"/>
+  </g>
+  <g font-size="12">
+    <rect x="40" y="368" width="11" height="11" rx="3" fill="#256a4b"/>
+    <text x="57" y="378" fill="#57544a">TypeScript 50%</text>
+    <rect x="200" y="368" width="11" height="11" rx="3" fill="#8b5a12"/>
+    <text x="217" y="378" fill="#57544a">Python 33%</text>
+    <rect x="340" y="368" width="11" height="11" rx="3" fill="#a24b2a"/>
+    <text x="357" y="378" fill="#57544a">Other 17%</text>
+    <text x="920" y="378" text-anchor="end" fill="#77746b" font-size="11">Jan &#8211; Dec 2026</text>
+  </g>
+
+  <text x="480" y="408" text-anchor="middle" font-size="11.5" fill="#77746b">from first commit to full agent stack &#8212; the year of building</text>
+</svg>

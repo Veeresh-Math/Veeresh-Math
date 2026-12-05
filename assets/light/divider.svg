@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 24" width="960" height="24" role="presentation" aria-hidden="true">
+  <line x1="0" y1="12" x2="456" y2="12" stroke="#c5c0b2" stroke-width="1"/>
+  <line x1="504" y1="12" x2="960" y2="12" stroke="#c5c0b2" stroke-width="1"/>
+  <rect x="476" y="8" width="8" height="8" fill="#5a7a4a" transform="rotate(45 480 12)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>

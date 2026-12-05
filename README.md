@@ -1,28 +1,30 @@
 <!--
-  DESIGN SYSTEM
+  DESIGN SYSTEM — threeui (sepia)
   ─────────────────────────────────────────────
-  bg        #06060c   deep space
-  surface   #12101f   card
-  violet    #8b5cf6   primary
-  cyan      #22d3ee   accent
-  magenta   #e879f9   highlight
-  text      #f1f5f9 / #94a3b8
+  page      #0c0a08   warm charcoal
+  wall      #13110e   card
+  surface   #1b1814   raised
+  fill      #efe6d6   cream button / cursor
+  text      #f4eee4 / #9a9080 / #8a8070
+  accents   sage #9db87a · gold #d0b070 · copper #d29a6e
+            moss #b8c4a0 · clay #c09080
+  type      JetBrains Mono everywhere
+  radii     5–14px cards · 999px chips
   motion    first frame = complete picture
-            crossfade > clip
-            one hero animation, rest calm
+            crossfade > clip · calm, slow
 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg">
   <img alt="Veeresh Math — AI Engineer and Full-Stack Builder. Open to opportunities." src="./assets/hero.svg" width="100%">
 </picture>
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
-[![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=8B5CF6&logoWidth=18)](https://github.com/Veeresh-Math)
-[![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=8B5CF6&label=Views)](https://github.com/Veeresh-Math)
+[![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=9DB87A&logoWidth=18)](https://github.com/Veeresh-Math)
+[![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=9DB87A&label=Views)](https://github.com/Veeresh-Math)
 
 </div>
 
@@ -30,20 +32,34 @@
 
 ## `$ whoami`
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal introduction: Veeresh Math, AI Engineer and Full-Stack Builder. Open to internships, collaborations, and open source.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/terminal.svg">
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal introduction: Veeresh Math, AI Engineer and Full-Stack Builder. Open to internships, collaborations, and open source.">
+</picture>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🚀 Selected Work
+## `$ neofetch`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/neofetch.svg">
+  <img src="./assets/neofetch.svg" width="100%" alt="Neofetch-style system info: role, focus, languages, frameworks, 7 public repos, Karnataka India.">
+</picture>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## Selected Work
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/Veeresh-Math/JanMitra-AI-Scheme-Assistant"><img src="./assets/proj-01.svg" width="100%" alt="JanMitra — AI Scheme Assistant. AICTE IBM SkillsBuild internship project."></a></td>
-<td width="50%"><a href="https://github.com/Veeresh-Math/Street-Vendor-Digitalization-Agent"><img src="./assets/proj-02.svg" width="100%" alt="Street Vendor Digitalization Agent — multilingual social-impact agent."></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/JanMitra-AI-Scheme-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-01.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-01.svg"><img src="./assets/proj-01.svg" width="100%" alt="JanMitra — AI Scheme Assistant. AICTE IBM SkillsBuild internship project."></picture></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/Street-Vendor-Digitalization-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-02.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-02.svg"><img src="./assets/proj-02.svg" width="100%" alt="Street Vendor Digitalization Agent — multilingual social-impact agent."></picture></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/Veeresh-Math/chama-ai"><img src="./assets/proj-03.svg" width="100%" alt="Cham.ai — AI-powered wealth collective, fintech, MIT licensed."></a></td>
-<td width="50%"><a href="https://github.com/Veeresh-Math/Razorpay-Nexus-Agent"><img src="./assets/proj-04.svg" width="100%" alt="Razorpay Nexus-Agent — Buildathon 2026 multi-track payment engine."></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/chama-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-03.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-03.svg"><img src="./assets/proj-03.svg" width="100%" alt="Cham.ai — AI-powered wealth collective, fintech, MIT licensed."></picture></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/DescriptAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-04.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-04.svg"><img src="./assets/proj-04.svg" width="100%" alt="DescriptAI — AI product description generator for e-commerce."></picture></a></td>
 </tr>
 </table>
 
@@ -53,7 +69,6 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [DescriptAI](https://github.com/Veeresh-Math/DescriptAI) | AI product descriptions for e-commerce — bulk gen, multi-model, Shopify | Next.js · TypeScript |
 | [DescriptAI Pro](https://github.com/Veeresh-Math/descriptai-pro) | Free-forever SaaS on free-tier infra only | Next.js · HF · Cloudflare |
 | [RAG Practice](https://github.com/Veeresh-Math/ragpractice) | Retrieval-augmented generation experiments | Python |
 
@@ -63,7 +78,11 @@
 
 ## 🛠️ Technical Arsenal
 
-<img src="./assets/skills.svg" width="100%" alt="Skill bars: Python and AI 92%, TypeScript and React 87%, Agentic AI 89%, Backend 82%, Product UI 80%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/skills.svg">
+  <img src="./assets/skills.svg" width="100%" alt="Skill bars: Python and AI 92%, TypeScript and React 87%, Agentic AI 89%, Backend 82%, Product UI 80%">
+</picture>
 
 <div align="center">
 
@@ -91,6 +110,16 @@
 [![Language stack](https://www.gitskins.com/api/section/stack?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
 
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## 📅 Year in Review
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wrapped.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/wrapped.svg">
+  <img src="./assets/wrapped.svg" width="100%" alt="GitHub Wrapped 2026: 35 contributions, 30 commits, 7 public repos, 2 stars earned, language split TypeScript 50%, Python 33%.">
+</picture>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
@@ -133,7 +162,11 @@
 
 ## 🔗 Connect
 
-<img src="./assets/connect.svg" width="100%" alt="Open to AI/ML internships, full-stack roles, and collaborations. Reach me on LinkedIn.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/connect.svg">
+  <img src="./assets/connect.svg" width="100%" alt="Open to AI/ML internships, full-stack roles, and collaborations. Reach me on LinkedIn.">
+</picture>
 
 <div align="center">
 
@@ -144,8 +177,8 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06060c,40:1e1b4b,70:4c1d95,100:06060c&height=120&section=footer&animation=fadeIn" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0a08,40:1b1814,70:2b2620,100:0c0a08&height=120&section=footer&animation=fadeIn" width="100%" alt="">
 
-<sub>Designed &amp; built by Veeresh Math · one palette, one motion system · Dec 2026</sub>
+<sub>Designed &amp; built by Veeresh Math · design language after <a href="https://github.com/MengTo/threeui">threeui</a> · one palette, one motion system · Dec 2026</sub>
 
 </div>

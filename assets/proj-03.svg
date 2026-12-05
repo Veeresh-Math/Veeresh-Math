@@ -1,47 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230" role="img" aria-label="Cham.ai Wealth Collective project card">
-  <defs>
-    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#12101f"/>
-      <stop offset="100%" stop-color="#0a0a12"/>
-    </linearGradient>
-    <linearGradient id="cedge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-    <linearGradient id="cnum" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#67e8f9"/>
-      <stop offset="100%" stop-color="#6ee7b7"/>
-    </linearGradient>
-    <filter id="cg" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect x="1" y="1" width="458" height="228" rx="14" fill="url(#cbg)" stroke="url(#cedge)" stroke-width="1.5" stroke-opacity="0.85"/>
-  <rect x="1" y="1" width="458" height="4" rx="2" fill="url(#cedge)">
-    <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" begin="1s" repeatCount="indefinite"/>
-  </rect>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Cham.ai Wealth Collective project card">
+  <rect x="1" y="1" width="458" height="228" rx="12" fill="#1b1814" stroke="#2b2620"/>
 
-  <text x="24" y="56" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="url(#cnum)" filter="url(#cg)">03</text>
-  <text x="78" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Cham.ai</text>
-  <text x="78" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#67e8f9">Wealth Collective</text>
+  <text x="24" y="56" font-size="30" font-weight="700" fill="#d0b070">03</text>
+  <line x1="70" y1="32" x2="70" y2="64" stroke="#2b2620" stroke-width="1"/>
+  <text x="86" y="46" font-size="18" font-weight="700" fill="#f4eee4">Cham.ai</text>
+  <text x="86" y="68" font-size="12" fill="#d0b070">Wealth Collective</text>
 
-  <text x="24" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">AI-powered platform where communities save,</text>
-  <text x="24" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">invest, and grow together as ecosystems.</text>
+  <text x="24" y="104" font-size="12.5" fill="#9a9080">AI-powered platform where communities save,</text>
+  <text x="24" y="124" font-size="12.5" fill="#9a9080">invest, and grow together as ecosystems.</text>
 
-  <rect x="24" y="142" width="412" height="34" rx="8" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity="0.4"/>
-  <text x="36" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#67e8f9">★ Fintech · Community wealth · MIT licensed</text>
+  <rect x="24" y="142" width="412" height="34" rx="7" fill="#d0b070" fill-opacity="0.1" stroke="#d0b070" stroke-opacity="0.35"/>
+  <text x="36" y="164" font-size="11.5" fill="#d0b070">&#9733; Fintech &#183; Community wealth &#183; MIT licensed</text>
 
-  <g font-family="Consolas, monospace" font-size="11">
-    <rect x="24" y="190" width="84" height="24" rx="12" fill="#1e1b2e" stroke="#3178c6" stroke-opacity="0.6"/>
-    <text x="36" y="206" fill="#67e8f9">TypeScript</text>
-    <rect x="116" y="190" width="72" height="24" rx="12" fill="#1e1b2e" stroke="#22d3ee" stroke-opacity="0.5"/>
-    <text x="130" y="206" fill="#67e8f9">Next.js</text>
-    <rect x="196" y="190" width="42" height="24" rx="12" fill="#1e1b2e" stroke="#8b5cf6" stroke-opacity="0.5"/>
-    <text x="208" y="206" fill="#c4b5fd">AI</text>
-    <rect x="246" y="190" width="72" height="24" rx="12" fill="#1e1b2e" stroke="#34d399" stroke-opacity="0.5"/>
-    <text x="258" y="206" fill="#6ee7b7">Fintech</text>
-    <rect x="326" y="190" width="48" height="24" rx="12" fill="#1e1b2e" stroke="#fbbf24" stroke-opacity="0.5"/>
-    <text x="338" y="206" fill="#fcd34d">MIT</text>
+  <g font-size="11">
+    <rect x="24" y="190" width="94" height="24" rx="12" fill="#211d18" stroke="#3a342c"/>
+    <text x="36" y="206" fill="#9a9080">TypeScript</text>
+    <rect x="128" y="190" width="73" height="24" rx="12" fill="#211d18" stroke="#3a342c"/>
+    <text x="140" y="206" fill="#9a9080">Next.js</text>
+    <rect x="211" y="190" width="38" height="24" rx="12" fill="#211d18" stroke="#3a342c"/>
+    <text x="223" y="206" fill="#9a9080">AI</text>
+    <rect x="259" y="190" width="73" height="24" rx="12" fill="#211d18" stroke="#3a342c"/>
+    <text x="271" y="206" fill="#9a9080">Fintech</text>
+    <rect x="342" y="190" width="45" height="24" rx="12" fill="#211d18" stroke="#3a342c"/>
+    <text x="354" y="206" fill="#9a9080">MIT</text>
   </g>
 </svg>

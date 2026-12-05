@@ -1,119 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Veeresh Math — AI Engineer and Full-Stack Builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Veeresh Math &#8212; AI Engineer and Full-Stack Builder. Open to opportunities.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#06060c"/>
-      <stop offset="50%" stop-color="#0b0b18"/>
-      <stop offset="100%" stop-color="#06060c"/>
-    </linearGradient>
-    <radialGradient id="orbV" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9db87a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#9db87a" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orbC" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbM" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f1f5f9"/>
-      <stop offset="45%" stop-color="#c4b5fd"/>
-      <stop offset="100%" stop-color="#67e8f9"/>
-    </linearGradient>
-    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8b5cf6" stroke-opacity="0.06" stroke-width="1"/>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#f4eee4" stroke-opacity="0.03" stroke-width="1"/>
     </pattern>
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
 
-  <rect width="960" height="300" rx="18" fill="url(#bg)"/>
-  <rect width="960" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="960" height="300" rx="14" fill="#0c0a08"/>
+  <ellipse cx="220" cy="150" rx="340" ry="190" fill="url(#warm)"/>
+  <rect width="960" height="300" rx="14" fill="url(#grid)"/>
 
-  <ellipse cx="180" cy="90" rx="220" ry="140" fill="url(#orbV)">
-    <animateTransform attributeName="transform" type="translate" values="0 0; 40 -18; 0 0" dur="9s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="760" cy="210" rx="240" ry="150" fill="url(#orbC)">
-    <animateTransform attributeName="transform" type="translate" values="0 0; -36 14; 0 0" dur="11s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="520" cy="40" rx="180" ry="110" fill="url(#orbM)">
-    <animateTransform attributeName="transform" type="translate" values="0 0; 20 22; 0 0" dur="13s" repeatCount="indefinite"/>
-  </ellipse>
-
-  <g fill="#e2e8f0">
-    <circle cx="120" cy="220" r="1.6" opacity="0.7">
-      <animate attributeName="cy" values="220;200;220" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0.25;0.7" dur="5s" repeatCount="indefinite"/>
+  <g transform="translate(44,36)">
+    <rect width="228" height="28" rx="14" fill="#1b1814" stroke="#2b2620"/>
+    <circle cx="16" cy="14" r="4" fill="#9db87a">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="300" cy="70" r="1.4" fill="#67e8f9" opacity="0.8">
-      <animate attributeName="cy" values="70;90;70" dur="6.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="6.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="540" cy="240" r="1.5" fill="#c4b5fd" opacity="0.75">
-      <animate attributeName="cy" values="240;222;240" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.75;0.3;0.75" dur="7s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="700" cy="80" r="1.7" opacity="0.65">
-      <animate attributeName="cy" values="80;100;80" dur="5.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.65;0.25;0.65" dur="5.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="860" cy="180" r="1.4" fill="#67e8f9" opacity="0.7">
-      <animate attributeName="cy" values="180;162;180" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0.25;0.7" dur="8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="420" cy="160" r="1.3" fill="#f0abfc" opacity="0.6">
-      <animate attributeName="cy" values="160;176;160" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="6s" repeatCount="indefinite"/>
-    </circle>
+    <text x="30" y="18" font-size="11" fill="#9db87a" letter-spacing="1.6">OPEN TO OPPORTUNITIES</text>
   </g>
 
-  <g transform="translate(64,52)">
-    <rect width="210" height="30" rx="15" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.5"/>
-    <circle cx="18" cy="15" r="4" fill="#34d399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="32" y="19" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#c4b5fd" letter-spacing="1.5">OPEN TO OPPORTUNITIES</text>
-  </g>
+  <text x="44" y="130" font-size="46" font-weight="700" fill="#f4eee4" letter-spacing="-1">Veeresh Math</text>
 
-  <text x="64" y="140" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="url(#nameGrad)" letter-spacing="-1" filter="url(#glow)">VEERESH MATH</text>
-
-  <!-- Role crossfade: three lines, one visible at a time; first frame shows line 1 -->
-  <g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#67e8f9">
-    <text x="66" y="176">
+  <g font-size="16" fill="#9db87a">
+    <text x="46" y="166">
       <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;0.28;0.33;0.61;0.66;1" dur="9s" repeatCount="indefinite"/>
-      AI Engineer · Full-Stack Builder
+      AI Engineer &#183; Full-Stack Builder
     </text>
-    <text x="66" y="176" opacity="0">
+    <text x="46" y="166" opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.33;0.61;0.66;1" dur="9s" repeatCount="indefinite"/>
       Building agents for real-world impact
     </text>
-    <text x="66" y="176" opacity="0">
+    <text x="46" y="166" opacity="0">
       <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.61;0.66;0.94;0.97;0.99;1" dur="9s" repeatCount="indefinite"/>
-      TypeScript · Python · LLMs
+      TypeScript &#183; Python &#183; LLMs
     </text>
   </g>
 
-  <rect x="66" y="196" width="12" height="20" fill="#8b5cf6" opacity="0.9">
-    <animate attributeName="opacity" values="0.9;0.9;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  <rect x="376" y="153" width="9" height="16" fill="#efe6d6">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
   </rect>
 
-  <rect x="64" y="232" width="832" height="2" rx="1" fill="url(#lineGrad)">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
-  </rect>
+  <line x1="44" y1="196" x2="600" y2="196" stroke="#2b2620" stroke-width="1"/>
 
-  <g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">
-    <text x="64" y="266">📍 Karnataka, India</text>
-    <text x="250" y="266">🧩 8 public repos</text>
-    <text x="420" y="266">🚀 AI · Fintech · Social Impact</text>
-    <text x="700" y="266" fill="#c4b5fd">@Veeresh-Math</text>
+  <g font-size="12" fill="#8a8070">
+    <text x="44" y="226">Karnataka, India</text>
+    <text x="184" y="226">7 public repos</text>
+    <text x="308" y="226">AI &#183; Fintech &#183; Social Impact</text>
+    <text x="524" y="226" fill="#9db87a">@Veeresh-Math</text>
+    <text x="44" y="252" font-size="11">Building since Oct 2024 &#183; 35 contributions &#183; 30 commits</text>
+  </g>
+
+  <g transform="translate(636,36)">
+    <rect width="280" height="228" rx="12" fill="#13110e" stroke="#2b2620"/>
+    <circle cx="24" cy="30" r="4" fill="#9db87a">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="34" font-size="11" fill="#9db87a" letter-spacing="1.5">AVAILABLE</text>
+    <line x1="20" y1="52" x2="260" y2="52" stroke="#2b2620" stroke-width="1"/>
+
+    <g font-size="10" fill="#8a8070" letter-spacing="1">
+      <text x="20" y="82">ROLE</text>
+      <text x="20" y="112">FOCUS</text>
+      <text x="20" y="142">STACK</text>
+      <text x="20" y="172">LOCALE</text>
+      <text x="20" y="202">HANDLE</text>
+    </g>
+    <g font-size="11" fill="#f4eee4">
+      <text x="112" y="82">AI Engineer</text>
+      <text x="112" y="112">Agentic AI &#183; LLM apps</text>
+      <text x="112" y="142">TypeScript &#183; Python</text>
+      <text x="112" y="172">Karnataka, India</text>
+      <text x="112" y="202" fill="#9db87a">@Veeresh-Math</text>
+    </g>
   </g>
 </svg>

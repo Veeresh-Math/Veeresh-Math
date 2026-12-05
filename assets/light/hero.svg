@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Veeresh Math &#8212; AI Engineer and Full-Stack Builder. Open to opportunities.">
+  <defs>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#256a4b" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#256a4b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#131110" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="300" rx="14" fill="#dad7cc"/>
+  <ellipse cx="220" cy="150" rx="340" ry="190" fill="url(#warm)"/>
+  <rect width="960" height="300" rx="14" fill="url(#grid)"/>
+
+  <g transform="translate(44,36)">
+    <rect width="228" height="28" rx="14" fill="#ece9e0" stroke="#ddd9cd"/>
+    <circle cx="16" cy="14" r="4" fill="#256a4b">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="30" y="18" font-size="11" fill="#256a4b" letter-spacing="1.6">OPEN TO OPPORTUNITIES</text>
+  </g>
+
+  <text x="44" y="130" font-size="46" font-weight="700" fill="#131110" letter-spacing="-1">Veeresh Math</text>
+
+  <g font-size="16" fill="#256a4b">
+    <text x="46" y="166">
+      <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;0.28;0.33;0.61;0.66;1" dur="9s" repeatCount="indefinite"/>
+      AI Engineer &#183; Full-Stack Builder
+    </text>
+    <text x="46" y="166" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.33;0.61;0.66;1" dur="9s" repeatCount="indefinite"/>
+      Building agents for real-world impact
+    </text>
+    <text x="46" y="166" opacity="0">
+      <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.61;0.66;0.94;0.97;0.99;1" dur="9s" repeatCount="indefinite"/>
+      TypeScript &#183; Python &#183; LLMs
+    </text>
+  </g>
+
+  <rect x="376" y="153" width="9" height="16" fill="#0b0b0a">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <line x1="44" y1="196" x2="600" y2="196" stroke="#ddd9cd" stroke-width="1"/>
+
+  <g font-size="12" fill="#77746b">
+    <text x="44" y="226">Karnataka, India</text>
+    <text x="184" y="226">7 public repos</text>
+    <text x="308" y="226">AI &#183; Fintech &#183; Social Impact</text>
+    <text x="524" y="226" fill="#256a4b">@Veeresh-Math</text>
+    <text x="44" y="252" font-size="11">Building since Oct 2024 &#183; 35 contributions &#183; 30 commits</text>
+  </g>
+
+  <g transform="translate(636,36)">
+    <rect width="280" height="228" rx="12" fill="#e4e1d7" stroke="#ddd9cd"/>
+    <circle cx="24" cy="30" r="4" fill="#256a4b">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="34" font-size="11" fill="#256a4b" letter-spacing="1.5">AVAILABLE</text>
+    <line x1="20" y1="52" x2="260" y2="52" stroke="#ddd9cd" stroke-width="1"/>
+
+    <g font-size="10" fill="#77746b" letter-spacing="1">
+      <text x="20" y="82">ROLE</text>
+      <text x="20" y="112">FOCUS</text>
+      <text x="20" y="142">STACK</text>
+      <text x="20" y="172">LOCALE</text>
+      <text x="20" y="202">HANDLE</text>
+    </g>
+    <g font-size="11" fill="#131110">
+      <text x="112" y="82">AI Engineer</text>
+      <text x="112" y="112">Agentic AI &#183; LLM apps</text>
+      <text x="112" y="142">TypeScript &#183; Python</text>
+      <text x="112" y="172">Karnataka, India</text>
+      <text x="112" y="202" fill="#256a4b">@Veeresh-Math</text>
+    </g>
+  </g>
+</svg>
