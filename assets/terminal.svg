@@ -10,33 +10,33 @@
   <rect width="960" height="400" rx="12" fill="#13110e" stroke="#2b2620"/>
 
   <path d="M12 0 H948 A12 12 0 0 1 960 12 V44 H0 V12 A12 12 0 0 1 12 0 Z" fill="#1b1814"/>
-  <circle cx="26" cy="22" r="6" fill="#c08070"/>
-  <circle cx="48" cy="22" r="6" fill="#d0b070"/>
-  <circle cx="70" cy="22" r="6" fill="#9db87a"/>
-  <text x="480" y="26" text-anchor="middle" font-size="12" fill="#8a8070">veeresh@github &#8212; zsh &#8212; 96&#215;24</text>
+  <circle cx="28" cy="22" r="6" fill="#c08070"/>
+  <circle cx="52" cy="22" r="6" fill="#d0b070"/>
+  <circle cx="76" cy="22" r="6" fill="#9db87a"/>
+  <text x="480" y="26" text-anchor="middle" font-size="12" fill="#8f897d">veeresh@github &#8212; zsh &#8212; 96&#215;24</text>
   <rect x="0" y="44" width="960" height="1" fill="url(#accentline)"/>
 
   <g font-size="14.5">
-    <text x="28" y="84" fill="#9db87a">&#10140; <tspan fill="#8a8070">~/github</tspan> <tspan fill="#f4eee4">whoami</tspan></text>
-    <text x="28" y="112" fill="#f4eee4">Veeresh Math &#8212; AI Engineer &amp; Full-Stack Builder</text>
+    <text x="32" y="84" fill="#9db87a">&#10140; <tspan fill="#8f897d">~/github</tspan> <tspan fill="#f4eee4">whoami</tspan></text>
+    <text x="32" y="112" fill="#f4eee4">Veeresh Math &#8212; AI Engineer &amp; Full-Stack Builder</text>
 
-    <text x="28" y="152" fill="#9db87a">&#10140; <tspan fill="#8a8070">~/github</tspan> <tspan fill="#f4eee4">cat about.md</tspan></text>
-    <text x="28" y="180" fill="#9a9080">I build <tspan fill="#d0b070">AI-powered products</tspan> and <tspan fill="#9db87a">full-stack apps</tspan></text>
-    <text x="28" y="204" fill="#9a9080">that turn complex problems into simple software &#8212;</text>
-    <text x="28" y="228" fill="#9a9080">govt-scheme discovery &#183; multilingual agents &#183; fintech.</text>
+    <text x="32" y="152" fill="#9db87a">&#10140; <tspan fill="#8f897d">~/github</tspan> <tspan fill="#f4eee4">cat about.md</tspan></text>
+    <text x="32" y="180" fill="#9a9080">I build <tspan fill="#d0b070">AI-powered products</tspan> and <tspan fill="#9db87a">full-stack apps</tspan></text>
+    <text x="32" y="204" fill="#9a9080">that turn complex problems into simple software &#8212;</text>
+    <text x="32" y="228" fill="#9a9080">govt-scheme discovery &#183; multilingual agents &#183; fintech.</text>
 
-    <text x="28" y="268" fill="#9db87a">&#10140; <tspan fill="#8a8070">~/github</tspan> <tspan fill="#f4eee4">ls skills/</tspan></text>
-    <text x="28" y="296" fill="#9db87a">agents/</text>
-    <text x="140" y="296" fill="#b8c4a0">typescript/</text>
-    <text x="290" y="296" fill="#d29a6e">python/</text>
-    <text x="404" y="296" fill="#d0b070">nextjs/</text>
-    <text x="512" y="296" fill="#c9a06e">llms/</text>
-    <text x="600" y="296" fill="#c09080">fastapi/</text>
+    <text x="32" y="268" fill="#9db87a">&#10140; <tspan fill="#8f897d">~/github</tspan> <tspan fill="#f4eee4">ls skills/</tspan></text>
+    <text x="32" y="296" fill="#9db87a">agents/</text>
+    <text x="144" y="296" fill="#b8c4a0">typescript/</text>
+    <text x="294" y="296" fill="#d29a6e">python/</text>
+    <text x="408" y="296" fill="#d0b070">nextjs/</text>
+    <text x="516" y="296" fill="#c9a06e">llms/</text>
+    <text x="604" y="296" fill="#c09080">fastapi/</text>
 
-    <text x="28" y="336" fill="#9db87a">&#10140; <tspan fill="#8a8070">~/github</tspan> <tspan fill="#f4eee4">echo $STATUS</tspan></text>
-    <text x="28" y="364" fill="#9db87a"><tspan fill="#9db87a">&#9679;</tspan> open to internships &#183; collaborations &#183; open source</text>
+    <text x="32" y="336" fill="#9db87a">&#10140; <tspan fill="#8f897d">~/github</tspan> <tspan fill="#f4eee4">echo $STATUS</tspan></text>
+    <text x="32" y="364" fill="#9db87a"><tspan fill="#9db87a">&#9679;</tspan> open to internships &#183; collaborations &#183; open source</text>
 
-    <rect x="28" y="376" width="10" height="15" fill="#efe6d6">
+    <rect x="32" y="376" width="10" height="15" fill="#efe6d6">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
     </rect>
   </g>

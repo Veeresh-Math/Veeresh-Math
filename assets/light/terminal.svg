@@ -1,42 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Terminal window introducing Veeresh Math">
   <defs>
     <linearGradient id="accentline" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#256a4b" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#256a4b" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#256a4b" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#1f6244" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#1f6244" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#1f6244" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="960" height="400" rx="12" fill="#e4e1d7" stroke="#ddd9cd"/>
+  <rect width="960" height="400" rx="12" fill="#e4e1d7" stroke="#d3cec1"/>
 
   <path d="M12 0 H948 A12 12 0 0 1 960 12 V44 H0 V12 A12 12 0 0 1 12 0 Z" fill="#ece9e0"/>
-  <circle cx="26" cy="22" r="6" fill="#c08070"/>
-  <circle cx="48" cy="22" r="6" fill="#8b5a12"/>
-  <circle cx="70" cy="22" r="6" fill="#256a4b"/>
-  <text x="480" y="26" text-anchor="middle" font-size="12" fill="#77746b">veeresh@github &#8212; zsh &#8212; 96&#215;24</text>
+  <circle cx="28" cy="22" r="6" fill="#964426"/>
+  <circle cx="52" cy="22" r="6" fill="#7d5210"/>
+  <circle cx="76" cy="22" r="6" fill="#1f6244"/>
+  <text x="480" y="26" text-anchor="middle" font-size="12" fill="#5f5c54">veeresh@github &#8212; zsh &#8212; 96&#215;24</text>
   <rect x="0" y="44" width="960" height="1" fill="url(#accentline)"/>
 
   <g font-size="14.5">
-    <text x="28" y="84" fill="#256a4b">&#10140; <tspan fill="#77746b">~/github</tspan> <tspan fill="#131110">whoami</tspan></text>
-    <text x="28" y="112" fill="#131110">Veeresh Math &#8212; AI Engineer &amp; Full-Stack Builder</text>
+    <text x="32" y="84" fill="#1f6244">&#10140; <tspan fill="#5f5c54">~/github</tspan> <tspan fill="#131110">whoami</tspan></text>
+    <text x="32" y="112" fill="#131110">Veeresh Math &#8212; AI Engineer &amp; Full-Stack Builder</text>
 
-    <text x="28" y="152" fill="#256a4b">&#10140; <tspan fill="#77746b">~/github</tspan> <tspan fill="#131110">cat about.md</tspan></text>
-    <text x="28" y="180" fill="#57544a">I build <tspan fill="#8b5a12">AI-powered products</tspan> and <tspan fill="#256a4b">full-stack apps</tspan></text>
-    <text x="28" y="204" fill="#57544a">that turn complex problems into simple software &#8212;</text>
-    <text x="28" y="228" fill="#57544a">govt-scheme discovery &#183; multilingual agents &#183; fintech.</text>
+    <text x="32" y="152" fill="#1f6244">&#10140; <tspan fill="#5f5c54">~/github</tspan> <tspan fill="#131110">cat about.md</tspan></text>
+    <text x="32" y="180" fill="#57544a">I build <tspan fill="#7d5210">AI-powered products</tspan> and <tspan fill="#1f6244">full-stack apps</tspan></text>
+    <text x="32" y="204" fill="#57544a">that turn complex problems into simple software &#8212;</text>
+    <text x="32" y="228" fill="#57544a">govt-scheme discovery &#183; multilingual agents &#183; fintech.</text>
 
-    <text x="28" y="268" fill="#256a4b">&#10140; <tspan fill="#77746b">~/github</tspan> <tspan fill="#131110">ls skills/</tspan></text>
-    <text x="28" y="296" fill="#256a4b">agents/</text>
-    <text x="140" y="296" fill="#246a73">typescript/</text>
-    <text x="290" y="296" fill="#a24b2a">python/</text>
-    <text x="404" y="296" fill="#8b5a12">nextjs/</text>
-    <text x="512" y="296" fill="#98512a">llms/</text>
-    <text x="600" y="296" fill="#8a3e5e">fastapi/</text>
+    <text x="32" y="268" fill="#1f6244">&#10140; <tspan fill="#5f5c54">~/github</tspan> <tspan fill="#131110">ls skills/</tspan></text>
+    <text x="32" y="296" fill="#1f6244">agents/</text>
+    <text x="144" y="296" fill="#1d5c66">typescript/</text>
+    <text x="294" y="296" fill="#964426">python/</text>
+    <text x="408" y="296" fill="#7d5210">nextjs/</text>
+    <text x="516" y="296" fill="#8f4a24">llms/</text>
+    <text x="604" y="296" fill="#8a3e5e">fastapi/</text>
 
-    <text x="28" y="336" fill="#256a4b">&#10140; <tspan fill="#77746b">~/github</tspan> <tspan fill="#131110">echo $STATUS</tspan></text>
-    <text x="28" y="364" fill="#256a4b"><tspan fill="#256a4b">&#9679;</tspan> open to internships &#183; collaborations &#183; open source</text>
+    <text x="32" y="336" fill="#1f6244">&#10140; <tspan fill="#5f5c54">~/github</tspan> <tspan fill="#131110">echo $STATUS</tspan></text>
+    <text x="32" y="364" fill="#1f6244"><tspan fill="#1f6244">&#9679;</tspan> open to internships &#183; collaborations &#183; open source</text>
 
-    <rect x="28" y="376" width="10" height="15" fill="#0b0b0a">
+    <rect x="32" y="376" width="10" height="15" fill="#0b0b0a">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
     </rect>
   </g>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" width="960" height="160" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Connect with Veeresh Math">
-  <rect width="960" height="160" rx="12" fill="#e4e1d7" stroke="#ddd9cd"/>
+  <rect width="960" height="160" rx="12" fill="#e4e1d7" stroke="#d3cec1"/>
 
-  <text x="40" y="50" font-size="11" fill="#256a4b" letter-spacing="3">LET&#39;S BUILD SOMETHING</text>
+  <text x="40" y="50" font-size="11" fill="#1f6244" letter-spacing="3">LET&#39;S BUILD SOMETHING</text>
   <text x="40" y="86" font-size="23" font-weight="700" fill="#131110">Open to AI/ML internships &#183; Full-stack roles &#183; Collabs</text>
   <text x="40" y="118" font-size="13" fill="#57544a">The best way to reach me is LinkedIn &#8212; I actually reply.</text>
 
   <g font-size="14" font-weight="600">
     <rect x="648" y="52" width="136" height="44" rx="9" fill="#0b0b0a"/>
     <text x="716" y="79" text-anchor="middle" fill="#e4e1d7">LinkedIn &#8594;</text>
-    <rect x="796" y="52" width="124" height="44" rx="9" fill="#ece9e0" stroke="#cbc7ba"/>
+    <rect x="796" y="52" width="124" height="44" rx="9" fill="#ece9e0" stroke="#c4bfae"/>
     <text x="858" y="79" text-anchor="middle" fill="#131110">GitHub &#8594;</text>
   </g>
 </svg>

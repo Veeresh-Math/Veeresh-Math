@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="GitHub Wrapped 2026 for Veeresh Math">
   <rect width="960" height="420" rx="14" fill="#0c0a08" stroke="#2b2620"/>
 
-  <text x="480" y="54" text-anchor="middle" font-size="13" fill="#8a8070" letter-spacing="6">GITHUB WRAPPED</text>
+  <text x="480" y="54" text-anchor="middle" font-size="13" fill="#8f897d" letter-spacing="6">GITHUB WRAPPED</text>
   <text x="480" y="102" text-anchor="middle" font-size="40" font-weight="700" fill="#f4eee4">2 0 2 6</text>
   <text x="480" y="130" text-anchor="middle" font-size="13" fill="#9db87a">your year in code, Veeresh</text>
 
@@ -9,30 +9,30 @@
     <rect x="40" y="156" width="200" height="120" rx="9" fill="#1b1814" stroke="#2b2620"/>
     <text x="140" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#9db87a">35</text>
     <text x="140" y="246" text-anchor="middle" font-size="12.5" fill="#9a9080">contributions</text>
-    <text x="140" y="264" text-anchor="middle" font-size="10.5" fill="#8a8070">all-time public</text>
+    <text x="140" y="264" text-anchor="middle" font-size="10.5" fill="#8f897d">all-time public</text>
 
-    <rect x="260" y="156" width="200" height="120" rx="9" fill="#1b1814" stroke="#2b2620"/>
-    <text x="360" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#d0b070">30</text>
-    <text x="360" y="246" text-anchor="middle" font-size="12.5" fill="#9a9080">commits</text>
-    <text x="360" y="264" text-anchor="middle" font-size="10.5" fill="#8a8070">shipped this year</text>
+    <rect x="264" y="156" width="200" height="120" rx="9" fill="#1b1814" stroke="#2b2620"/>
+    <text x="364" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#d0b070">30</text>
+    <text x="364" y="246" text-anchor="middle" font-size="12.5" fill="#9a9080">commits</text>
+    <text x="364" y="264" text-anchor="middle" font-size="10.5" fill="#8f897d">shipped this year</text>
 
-    <rect x="480" y="156" width="200" height="120" rx="9" fill="#1b1814" stroke="#2b2620"/>
-    <text x="580" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#d29a6e">7</text>
-    <text x="580" y="246" text-anchor="middle" font-size="12.5" fill="#9a9080">public repos</text>
-    <text x="580" y="264" text-anchor="middle" font-size="10.5" fill="#8a8070">5 original &#183; 1 fork &#183; 1 profile</text>
+    <rect x="488" y="156" width="200" height="120" rx="9" fill="#1b1814" stroke="#2b2620"/>
+    <text x="588" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#d29a6e">7</text>
+    <text x="588" y="246" text-anchor="middle" font-size="12.5" fill="#9a9080">public repos</text>
+    <text x="588" y="264" text-anchor="middle" font-size="10.5" fill="#8f897d">5 original &#183; 1 fork &#183; 1 profile</text>
 
-    <rect x="700" y="156" width="220" height="120" rx="9" fill="#1b1814" stroke="#2b2620"/>
-    <text x="810" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#b8c4a0">2</text>
-    <text x="810" y="246" text-anchor="middle" font-size="12.5" fill="#9a9080">stars earned</text>
-    <text x="810" y="264" text-anchor="middle" font-size="10.5" fill="#8a8070">from the community</text>
+    <rect x="712" y="156" width="208" height="120" rx="9" fill="#1b1814" stroke="#2b2620"/>
+    <text x="816" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#b8c4a0">2</text>
+    <text x="816" y="246" text-anchor="middle" font-size="12.5" fill="#9a9080">stars earned</text>
+    <text x="816" y="264" text-anchor="middle" font-size="10.5" fill="#8f897d">from the community</text>
   </g>
 
-  <text x="40" y="318" font-size="12" fill="#8a8070" letter-spacing="2">LANGUAGE SPLIT</text>
+  <text x="40" y="318" font-size="12" fill="#8f897d" letter-spacing="2">LANGUAGE SPLIT</text>
   <g>
     <rect x="40" y="332" width="880" height="20" rx="5" fill="#211d18"/>
-    <path d="M45 332 H440 V352 H45 A5 5 0 0 1 40 347 V337 A5 5 0 0 1 45 332 Z" fill="#9db87a"/>
-    <rect x="440" y="332" width="293" height="20" fill="#d0b070"/>
-    <path d="M733 332 H915 A5 5 0 0 1 920 337 V347 A5 5 0 0 1 915 352 H733 Z" fill="#d29a6e"/>
+    <path d="M45 332 H480 V352 H45 A5 5 0 0 1 40 347 V337 A5 5 0 0 1 45 332 Z" fill="#9db87a"/>
+    <rect x="480" y="332" width="290" height="20" fill="#d0b070"/>
+    <path d="M770 332 H915 A5 5 0 0 1 920 337 V347 A5 5 0 0 1 915 352 H770 Z" fill="#d29a6e"/>
   </g>
   <g font-size="12">
     <rect x="40" y="368" width="11" height="11" rx="3" fill="#9db87a"/>
@@ -41,8 +41,8 @@
     <text x="217" y="378" fill="#9a9080">Python 33%</text>
     <rect x="340" y="368" width="11" height="11" rx="3" fill="#d29a6e"/>
     <text x="357" y="378" fill="#9a9080">Other 17%</text>
-    <text x="920" y="378" text-anchor="end" fill="#8a8070" font-size="11">Jan &#8211; Dec 2026</text>
+    <text x="920" y="378" text-anchor="end" fill="#8f897d" font-size="11">Jan &#8211; Dec 2026</text>
   </g>
 
-  <text x="480" y="408" text-anchor="middle" font-size="11.5" fill="#8a8070">from first commit to full agent stack &#8212; the year of building</text>
+  <text x="480" y="408" text-anchor="middle" font-size="11.5" fill="#8f897d">from first commit to full agent stack &#8212; the year of building</text>
 </svg>

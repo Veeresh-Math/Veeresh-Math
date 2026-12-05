@@ -6,11 +6,11 @@
   <text x="86" y="46" font-size="18" font-weight="700" fill="#f4eee4">JanMitra</text>
   <text x="86" y="68" font-size="12" fill="#9db87a">AI Scheme Assistant</text>
 
-  <text x="24" y="104" font-size="12.5" fill="#9a9080">Government-scheme discovery assistant that</text>
-  <text x="24" y="124" font-size="12.5" fill="#9a9080">helps citizens find benefits they qualify for.</text>
+  <text x="24" y="100" font-size="11.5" fill="#9db87a">&#9733; AICTE | IBM SkillsBuild &#183; BharatCares internship</text>
+  <text x="24" y="122" font-size="12.5" fill="#9a9080">Find government schemes you qualify for, fast.</text>
 
-  <rect x="24" y="142" width="412" height="34" rx="7" fill="#9db87a" fill-opacity="0.1" stroke="#9db87a" stroke-opacity="0.35"/>
-  <text x="36" y="164" font-size="11.5" fill="#9db87a">&#9733; AICTE | IBM SkillsBuild &#183; BharatCares internship</text>
+  <rect x="24" y="136" width="412" height="40" rx="7" fill="#211d18" stroke="#3a342c"/>
+  <text x="36" y="161" font-size="11"><tspan fill="#9db87a">[query]</tspan><tspan fill="#9a9080"> which scheme for a BPL family? &#8594; 3 matches</tspan></text>
 
   <g font-size="11">
     <rect x="24" y="190" width="66" height="24" rx="12" fill="#211d18" stroke="#3a342c"/>

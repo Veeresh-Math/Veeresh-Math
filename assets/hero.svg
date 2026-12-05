@@ -13,7 +13,7 @@
   <ellipse cx="220" cy="150" rx="340" ry="190" fill="url(#warm)"/>
   <rect width="960" height="300" rx="14" fill="url(#grid)"/>
 
-  <g transform="translate(44,36)">
+  <g transform="translate(40,36)">
     <rect width="228" height="28" rx="14" fill="#1b1814" stroke="#2b2620"/>
     <circle cx="16" cy="14" r="4" fill="#9db87a">
       <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
@@ -21,38 +21,38 @@
     <text x="30" y="18" font-size="11" fill="#9db87a" letter-spacing="1.6">OPEN TO OPPORTUNITIES</text>
   </g>
 
-  <text x="44" y="130" font-size="46" font-weight="700" fill="#f4eee4" letter-spacing="-1">Veeresh Math</text>
+  <text x="40" y="130" font-size="46" font-weight="700" fill="#f4eee4" letter-spacing="-1">Veeresh Math</text>
 
   <g font-size="16" fill="#9db87a">
-    <text x="46" y="166">
+    <text x="42" y="166">
       <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;0.28;0.33;0.61;0.66;1" dur="9s" repeatCount="indefinite"/>
       AI Engineer &#183; Full-Stack Builder
     </text>
-    <text x="46" y="166" opacity="0">
+    <text x="42" y="166" opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.33;0.61;0.66;1" dur="9s" repeatCount="indefinite"/>
       Building agents for real-world impact
     </text>
-    <text x="46" y="166" opacity="0">
+    <text x="42" y="166" opacity="0">
       <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.61;0.66;0.94;0.97;0.99;1" dur="9s" repeatCount="indefinite"/>
       TypeScript &#183; Python &#183; LLMs
     </text>
   </g>
 
-  <rect x="376" y="153" width="9" height="16" fill="#efe6d6">
+  <rect x="404" y="153" width="9" height="16" fill="#efe6d6">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
   </rect>
 
-  <line x1="44" y1="196" x2="600" y2="196" stroke="#2b2620" stroke-width="1"/>
+  <line x1="40" y1="196" x2="600" y2="196" stroke="#2b2620" stroke-width="1"/>
 
-  <g font-size="12" fill="#8a8070">
-    <text x="44" y="226">Karnataka, India</text>
-    <text x="184" y="226">7 public repos</text>
-    <text x="308" y="226">AI &#183; Fintech &#183; Social Impact</text>
-    <text x="524" y="226" fill="#9db87a">@Veeresh-Math</text>
-    <text x="44" y="252" font-size="11">Building since Oct 2024 &#183; 35 contributions &#183; 30 commits</text>
+  <g font-size="12" fill="#8f897d">
+    <text x="40" y="226">Karnataka, India</text>
+    <text x="180" y="226">7 public repos</text>
+    <text x="304" y="226">AI &#183; Fintech &#183; Social Impact</text>
+    <text x="520" y="226" fill="#9db87a">@Veeresh-Math</text>
+    <text x="40" y="252" font-size="11">Building since Oct 2024 &#183; 35 contributions &#183; 30 commits</text>
   </g>
 
-  <g transform="translate(636,36)">
+  <g transform="translate(640,36)">
     <rect width="280" height="228" rx="12" fill="#13110e" stroke="#2b2620"/>
     <circle cx="24" cy="30" r="4" fill="#9db87a">
       <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
@@ -60,7 +60,7 @@
     <text x="38" y="34" font-size="11" fill="#9db87a" letter-spacing="1.5">AVAILABLE</text>
     <line x1="20" y1="52" x2="260" y2="52" stroke="#2b2620" stroke-width="1"/>
 
-    <g font-size="10" fill="#8a8070" letter-spacing="1">
+    <g font-size="10" fill="#8f897d" letter-spacing="1">
       <text x="20" y="82">ROLE</text>
       <text x="20" y="112">FOCUS</text>
       <text x="20" y="142">STACK</text>

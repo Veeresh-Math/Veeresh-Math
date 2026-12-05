@@ -5,7 +5,7 @@
   wall      #13110e   card
   surface   #1b1814   raised
   fill      #efe6d6   cream button / cursor
-  text      #f4eee4 / #9a9080 / #8a8070
+  text      #f4eee4 / #9a9080 / #8f897d
   accents   sage #9db87a · gold #d0b070 · copper #d29a6e
             moss #b8c4a0 · clay #c09080
   type      JetBrains Mono everywhere
@@ -50,7 +50,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## Selected Work
+## `$ ls ./work`
 
 <table>
 <tr>
@@ -64,7 +64,7 @@
 </table>
 
 <details>
-<summary><b>📦 Archive — more builds</b></summary>
+<summary><b>Archive — more builds</b></summary>
 <br/>
 
 | Project | What it does | Stack |
@@ -76,7 +76,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🛠️ Technical Arsenal
+## `$ skills`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.svg">
@@ -101,7 +101,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 📊 Live Signals
+## `$ stats`
 
 <div align="center">
 
@@ -113,7 +113,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 📅 Year in Review
+## `$ wrapped`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wrapped.svg">
@@ -123,7 +123,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🏔️ Contribution Terrain
+## `$ graph`
 
 <div align="center">
 
@@ -145,7 +145,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🐍 Contribution Trail
+## `$ snake`
 
 <div align="center">
 
@@ -154,13 +154,13 @@
   <img alt="Animated contribution snake eating the contribution graph" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output/github-snake.svg" width="100%" />
 </picture>
 
-<sub>🐍 Regenerates daily · 3D terrain regenerates daily · stats update live</sub>
+<sub>Regenerates daily · 3D terrain regenerates daily · stats update live</sub>
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## 🔗 Connect
+## `$ contact`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/connect.svg">
