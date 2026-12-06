@@ -1,16 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Veeresh Math &#8212; AI Engineer and Full-Stack Builder. Open to opportunities.">
   <defs>
-    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#30d158" stop-opacity="0.07"/>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30d158" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#30d158" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#f5f5f7" stroke-opacity="0.03" stroke-width="1"/>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd60a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffd60a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9f0a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ff9f0a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#f5f5f7" stroke-opacity="0.02" stroke-width="1"/>
     </pattern>
+    <filter id="blur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="30"/>
+    </filter>
   </defs>
 
   <rect width="960" height="300" rx="14" fill="#0f1218"/>
-  <ellipse cx="220" cy="150" rx="340" ry="190" fill="url(#warm)"/>
+
+  <ellipse cx="180" cy="80" rx="280" ry="160" fill="url(#glow1)" filter="url(#blur)">
+    <animate attributeName="cx" values="180;200;180" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;100;80" dur="10s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <ellipse cx="780" cy="220" rx="240" ry="140" fill="url(#glow2)" filter="url(#blur)">
+    <animate attributeName="cx" values="780;760;780" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;200;220" dur="11s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <ellipse cx="500" cy="150" rx="200" ry="120" fill="url(#glow3)" filter="url(#blur)">
+    <animate attributeName="cx" values="500;520;500" dur="7s" repeatCount="indefinite"/>
+  </ellipse>
+
   <rect width="960" height="300" rx="14" fill="url(#grid)"/>
 
   <g transform="translate(40,36)">
@@ -48,31 +73,21 @@
     <text x="40" y="226">Karnataka, India</text>
     <text x="180" y="226">7 public repos</text>
     <text x="304" y="226">AI &#183; Fintech &#183; Social Impact</text>
-    <text x="520" y="226" fill="#30d158">@Veeresh-Math</text>
-    <text x="40" y="252" font-size="11">Building since Oct 2024 &#183; 35 contributions &#183; 30 commits</text>
   </g>
 
-  <g transform="translate(640,36)">
-    <rect width="280" height="228" rx="12" fill="#1a1d23" stroke="#3a3f48"/>
-    <circle cx="24" cy="30" r="4" fill="#ff453a">
-      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+  <g fill="#63e6be" opacity="0.6">
+    <circle cx="850" cy="80" r="3">
+      <animate attributeName="cy" values="80;70;80" dur="4s" repeatCount="indefinite"/>
     </circle>
-    <text x="38" y="34" font-size="11" font-weight="700" fill="#ff453a" letter-spacing="1.5">AVAILABLE</text>
-    <line x1="20" y1="52" x2="260" y2="52" stroke="#3a3f48" stroke-width="1"/>
-
-    <g font-size="10" fill="#86868b" letter-spacing="1">
-      <text x="20" y="82">ROLE</text>
-      <text x="20" y="112">FOCUS</text>
-      <text x="20" y="142">STACK</text>
-      <text x="20" y="172">LOCALE</text>
-      <text x="20" y="202">HANDLE</text>
-    </g>
-    <g font-size="11" fill="#f5f5f7">
-      <text x="112" y="82">AI Engineer</text>
-      <text x="112" y="112">Agentic AI &#183; LLM apps</text>
-      <text x="112" y="142">TypeScript &#183; Python</text>
-      <text x="112" y="172">Karnataka, India</text>
-      <text x="112" y="202" fill="#30d158">@Veeresh-Math</text>
-    </g>
+    <circle cx="880" cy="120" r="2">
+      <animate attributeName="cy" values="120;110;120" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="910" cy="160" r="2">
+      <animate attributeName="cy" values="160;150;160" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="870" cy="200" r="3">
+      <animate attributeName="cy" values="200;190;200" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
   </g>
+
 </svg>
