@@ -23,12 +23,6 @@
             crossfade > clip · calm, slow
 -->
 
-<picture style="position:absolute;top:0;left:0;z-index:100;pointer-events:none;">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow.svg">
-  <img src="./assets/snow.svg" width="100%" alt="">
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg">
