@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 80" width="960" height="80">
+  <g fill="#ffffff" opacity="0.7">
+    <circle r="1.8">
+      <animate attributeName="cx" from="80" to="880" dur="24s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-10" to="90" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.5">
+      <animate attributeName="cx" from="150" to="920" dur="28s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-15" to="95" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" keyTimes="0;0.5;1" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.4">
+      <animate attributeName="cx" from="220" to="750" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-8" to="88" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.7;0" keyTimes="0;0.5;1" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.0">
+      <animate attributeName="cx" from="300" to="850" dur="32s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-20" to="100" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" keyTimes="0;0.5;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.0">
+      <animate attributeName="cx" from="380" to="680" dur="26s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-12" to="92" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.6">
+      <animate attributeName="cx" from="450" to="900" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-15" to="95" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.8">
+      <animate attributeName="cx" from="520" to="780" dur="30s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-18" to="98" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" keyTimes="0;0.5;1" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.2">
+      <animate attributeName="cx" from="600" to="820" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-8" to="88" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.7;0" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.2">
+      <animate attributeName="cx" from="680" to="940" dur="25s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-14" to="94" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.5">
+      <animate attributeName="cx" from="750" to="650" dur="35s" repeatCount="indefinite"/>
+      <animate attributeName="cy" from="-22" to="102" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" keyTimes="0;0.5;1" dur="13s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

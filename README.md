@@ -24,6 +24,12 @@
 -->
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow-banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow-banner.svg">
+  <img src="./assets/snow-banner.svg" width="100%" alt="">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg">
   <img alt="Veeresh Math — AI Engineer and Full-Stack Builder. Open to opportunities." src="./assets/hero.svg" width="100%">
