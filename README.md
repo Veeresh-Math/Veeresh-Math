@@ -54,8 +54,30 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/neofetch.svg">
-  <img src="./assets/neofetch.svg" width="100%" alt="Neofetch-style system info: role, focus, languages, frameworks, 7 public repos, Karnataka India.">
+  <img src="./assets/neofetch.svg" width="100%" alt="Neofetch-style system info: role, focus, languages, frameworks, public repos, Karnataka India.">
 </picture>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## `$ currently building`
+
+<div align="center">
+
+<table>
+<tr>
+<td width="33%" align="center">
+  <img src="https://img.shields.io/badge/🤖%20AI%20Agents-In%20Progress-30D158?style=for-the-badge" alt="AI Agents">
+</td>
+<td width="33%" align="center">
+  <img src="https://img.shields.io/badge/⚡%20Full--Stack-SaaS-FF9F0A?style=for-the-badge" alt="Full-Stack SaaS">
+</td>
+<td width="33%" align="center">
+  <img src="https://img.shields.io/badge/🎨%20UI%2FUX-Design-63E6BE?style=for-the-badge" alt="UI/UX Design">
+</td>
+</tr>
+</table>
+
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
@@ -95,16 +117,22 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&logoWidth=16)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&logoWidth=16)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB&logoWidth=16)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white&logoWidth=16)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&logoWidth=16)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&logoWidth=16)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&logoWidth=16)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&logoWidth=16)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&logoWidth=16)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black&logoWidth=16)
+<table>
+<tr>
+<td align="center" width="20%">![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)</td>
+<td align="center" width="20%">![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)</td>
+<td align="center" width="20%">![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)</td>
+<td align="center" width="20%">![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)</td>
+<td align="center" width="20%">![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)</td>
+</tr>
+<tr>
+<td align="center" width="20%">![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)</td>
+<td align="center" width="20%">![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)</td>
+<td align="center" width="20%">![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)</td>
+<td align="center" width="20%">![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)</td>
+<td align="center" width="20%">![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)</td>
+</tr>
+</table>
 
 </div>
 
@@ -113,6 +141,22 @@
 ## `$ stats`
 
 <div align="center">
+
+<table>
+<tr>
+<td width="33%">
+  <img src="https://img.shields.io/badge/📊%20Total%20Commits-30+-30D158?style=for-the-badge" alt="Commits">
+</td>
+<td width="33%">
+  <img src="https://img.shields.io/badge/⭐%20Stars%20Earned-2-FFD60A?style=for-the-badge" alt="Stars">
+</td>
+<td width="33%">
+  <img src="https://img.shields.io/badge/📦%20Public%20Repos-7-FF9F0A?style=for-the-badge" alt="Repos">
+</td>
+</tr>
+</table>
+
+<br/><br/>
 
 [![GitHub stats](https://www.gitskins.com/api/section/stats?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
 <br/><br/>
@@ -127,7 +171,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wrapped.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/wrapped.svg">
-  <img src="./assets/wrapped.svg" width="100%" alt="GitHub Wrapped 2026: 35 contributions, 30 commits, 7 public repos, 2 stars earned, language split TypeScript 50%, Python 33%.">
+  <img src="./assets/wrapped.svg" width="100%" alt="GitHub Wrapped: 35 contributions, 30 commits, 7 public repos, 2 stars earned, language split TypeScript 50%, Python 33%.">
 </picture>
 
 <img src="./assets/divider.svg" width="100%" alt="">
@@ -169,6 +213,24 @@
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
+## `$ featured stars`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true&bg_color=00000000">
+  <img src="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true" width="48%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=facebook&repo=react&theme=transparent&hide_border=true&bg_color=00000000">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=facebook&repo=react&theme=transparent&hide_border=true" width="48%">
+</picture>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
 ## `$ contact`
 
 <picture>
@@ -186,7 +248,7 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0a08,40:1b1814,70:2b2620,100:0c0a08&height=120&section=footer&animation=fadeIn" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=30D158,63E6BE,FFD60A&height=120&section=footer&animation=fadeIn" width="100%" alt="">
 
 <sub>Designed &amp; built by Veeresh Math</sub>
 
