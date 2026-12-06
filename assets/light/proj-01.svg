@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="JanMitra &#8212; AI Scheme Assistant project card">
-  <rect x="1" y="1" width="458" height="228" rx="12" fill="#ece9e0" stroke="#d3cec1"/>
+  <rect x="1" y="1" width="458" height="228" rx="12" fill="#ffffff" stroke="#d2d2d7"/>
 
-  <text x="24" y="56" font-size="30" font-weight="700" fill="#1f6244">01</text>
-  <line x1="70" y1="32" x2="70" y2="64" stroke="#d3cec1" stroke-width="1"/>
-  <text x="86" y="46" font-size="18" font-weight="700" fill="#131110">JanMitra</text>
-  <text x="86" y="68" font-size="12" fill="#1f6244">AI Scheme Assistant</text>
+  <text x="24" y="56" font-size="30" font-weight="700" fill="#248a3d">01</text>
+  <line x1="70" y1="32" x2="70" y2="64" stroke="#d2d2d7" stroke-width="1"/>
+  <text x="86" y="46" font-size="18" font-weight="700" fill="#1d1d1f">JanMitra</text>
+  <text x="86" y="68" font-size="12" fill="#248a3d">AI Scheme Assistant</text>
 
-  <text x="24" y="100" font-size="11.5" fill="#1f6244">&#9733; AICTE | IBM SkillsBuild &#183; BharatCares internship</text>
+  <text x="24" y="100" font-size="11.5" fill="#248a3d">&#9733; AICTE | IBM SkillsBuild &#183; BharatCares internship</text>
   <text x="24" y="122" font-size="12.5" fill="#57544a">Find government schemes you qualify for, fast.</text>
 
   <rect x="24" y="136" width="412" height="40" rx="7" fill="#f1efe8" stroke="#c4bfae"/>
-  <text x="36" y="161" font-size="11"><tspan fill="#1f6244">[query]</tspan><tspan fill="#57544a"> which scheme for a BPL family? &#8594; 3 matches</tspan></text>
+  <text x="36" y="161" font-size="11"><tspan fill="#248a3d">[query]</tspan><tspan fill="#57544a"> which scheme for a BPL family? &#8594; 3 matches</tspan></text>
 
   <g font-size="11">
     <rect x="24" y="190" width="66" height="24" rx="12" fill="#f1efe8" stroke="#c4bfae"/>

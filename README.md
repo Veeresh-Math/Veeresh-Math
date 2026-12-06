@@ -1,13 +1,22 @@
 <!--
-  DESIGN SYSTEM — threeui (sepia)
+  DESIGN SYSTEM — Apple-inspired
   ─────────────────────────────────────────────
-  page      #0c0a08   warm charcoal
-  wall      #13110e   card
-  surface   #1b1814   raised
-  fill      #efe6d6   cream button / cursor
-  text      #f4eee4 / #9a9080 / #8f897d
-  accents   sage #9db87a · gold #d0b070 · copper #d29a6e
-            moss #b8c4a0 · clay #c09080
+  Dark Mode
+  page      #0f1218   Apple dark background
+  wall      #1a1d23   card
+  surface   #242933   raised
+  fill      #f5f5f7   primary text
+  text      #f5f5f7 / #a1a1aa / #86868b
+  accents   green #30d158 · yellow #ffd60a · orange #ff9f0a
+            mint #63e6be · red #ff453a
+  Light Mode
+  page      #f5f5f7   Apple light background
+  wall      #ffffff   card
+  surface   #f5f5f7   raised
+  fill      #1d1d1f   primary text
+  text      #1d1d1f / #6e6e73 / #86868b
+  accents   green #248a3d · yellow #b8860b · orange #c25600
+            mint #00a88e · red #ff3b30
   type      JetBrains Mono everywhere
   radii     5–14px cards · 999px chips
   motion    first frame = complete picture
@@ -23,8 +32,8 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
-[![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=9DB87A&logoWidth=18)](https://github.com/Veeresh-Math)
-[![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=9DB87A&label=Views)](https://github.com/Veeresh-Math)
+[![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=30D158&logoWidth=18)](https://github.com/Veeresh-Math)
+[![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=30D158&label=Views)](https://github.com/Veeresh-Math)
 
 </div>
 

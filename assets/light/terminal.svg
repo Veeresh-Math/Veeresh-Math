@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 208" width="960" height="208" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Terminal whoami: Veeresh Math, AI Engineer and Full-Stack Builder. Open to internships, collaborations, and open source.">
   <defs>
     <linearGradient id="accentline" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1f6244" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#1f6244" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#1f6244" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#248a3d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#248a3d" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#248a3d" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="960" height="208" rx="12" fill="#e4e1d7" stroke="#d3cec1"/>
+  <rect width="960" height="208" rx="12" fill="#f5f5f7" stroke="#d2d2d7"/>
 
-  <path d="M12 0 H948 A12 12 0 0 1 960 12 V44 H0 V12 A12 12 0 0 1 12 0 Z" fill="#ece9e0"/>
+  <path d="M12 0 H948 A12 12 0 0 1 960 12 V44 H0 V12 A12 12 0 0 1 12 0 Z" fill="#ffffff"/>
   <circle cx="28" cy="22" r="6" fill="#964426"/>
   <circle cx="52" cy="22" r="6" fill="#7d5210"/>
-  <circle cx="76" cy="22" r="6" fill="#1f6244"/>
-  <text x="480" y="26" text-anchor="middle" font-size="12" fill="#5f5c54">veeresh@github &#8212; zsh &#8212; 96&#215;24</text>
+  <circle cx="76" cy="22" r="6" fill="#248a3d"/>
+  <text x="480" y="26" text-anchor="middle" font-size="12" fill="#6e6e73">veeresh@github &#8212; zsh &#8212; 96&#215;24</text>
   <rect x="0" y="44" width="960" height="1" fill="url(#accentline)"/>
 
   <g font-size="14.5">
-    <text x="32" y="86" fill="#1f6244">&#10140; <tspan fill="#5f5c54">~/github</tspan> <tspan fill="#131110">whoami</tspan></text>
-    <text x="32" y="120" fill="#131110">Veeresh Math &#8212; AI Engineer &amp; Full-Stack Builder</text>
-    <text x="32" y="172" fill="#b3261e"><tspan fill="#b3261e">&#9679;</tspan> open to internships &#183; collaborations &#183; open source</text>
-    <rect x="484" y="160" width="9" height="16" fill="#0b0b0a">
+    <text x="32" y="86" fill="#248a3d">&#10140; <tspan fill="#6e6e73">~/github</tspan> <tspan fill="#1d1d1f">whoami</tspan></text>
+    <text x="32" y="120" fill="#1d1d1f">Veeresh Math &#8212; AI Engineer &amp; Full-Stack Builder</text>
+    <text x="32" y="172" fill="#ff3b30"><tspan fill="#ff3b30">&#9679;</tspan> open to internships &#183; collaborations &#183; open source</text>
+    <rect x="484" y="160" width="9" height="16" fill="#1d1d1f">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
     </rect>
   </g>
