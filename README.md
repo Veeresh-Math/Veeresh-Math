@@ -188,11 +188,11 @@
 
 <br/>
 
-![Activity graph](https://activity-graph.vercel.app/graph?username=Veeresh-Math&theme=github-dark&area=true&hide_border=true&radius=12)
+![Activity graph](https://activity-graph.vercel.app/graph?username=Veeresh-Math&theme=github-dark&area=true&hide_border=true&radius=12&v=20261206)
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Veeresh-Math&hide_border=true&radius=12&background=transparent&date_format=j%20M%20Y" alt="Contribution streak">
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Veeresh-Math&hide_border=true&radius=12&background=transparent&date_format=j%20M%20Y&v=20261206" alt="Contribution streak">
 
 </div>
 
@@ -218,8 +218,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true&bg_color=00000000">
-  <img src="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true" width="48%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true&bg_color=00000000&v=20261206">
+  <img src="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true&v=20261206" width="48%">
 </picture>
 
 <picture>
