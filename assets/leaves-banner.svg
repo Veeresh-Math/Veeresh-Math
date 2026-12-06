@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 80" width="960" height="80">
+  <g>
+    <path d="M0,-4 C2,-6 6,-6 8,-4 C10,-2 10,2 8,4 C6,6 2,6 0,4 C-2,2 -2,-2 0,-4 Z" fill="#FF9F0A" opacity="0.8">
+      <animate attributeName="transform" values="translate(80,-10) rotate(0); translate(200,40) rotate(180); translate(320,90) rotate(360)" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" keyTimes="0;0.5;1" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-5 C3,-7 7,-7 10,-5 C13,-3 13,3 10,5 C7,7 3,7 0,5 C-3,3 -3,-3 0,-5 Z" fill="#FFD60A" opacity="0.75">
+      <animate attributeName="transform" values="translate(150,-15) rotate(0); translate(300,35) rotate(-180); translate(450,85) rotate(-360)" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" keyTimes="0;0.5;1" dur="15s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-3 C2,-5 5,-5 7,-3 C9,-1 9,1 7,3 C5,5 2,5 0,3 C-2,1 -2,-1 0,-3 Z" fill="#FF453A" opacity="0.8">
+      <animate attributeName="transform" values="translate(250,-8) rotate(0); translate(400,45) rotate(200); translate(550,95) rotate(400)" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" keyTimes="0;0.5;1" dur="11s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-4 C3,-6 7,-6 10,-4 C13,-2 13,2 10,4 C7,6 3,6 0,4 C-3,2 -3,-2 0,-4 Z" fill="#63E6BE" opacity="0.7">
+      <animate attributeName="transform" values="translate(350,-12) rotate(0); translate(500,38) rotate(-150); translate(650,88) rotate(-300)" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.7;0" keyTimes="0;0.5;1" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-3 C2,-5 6,-5 8,-3 C10,-1 10,1 8,3 C6,5 2,5 0,3 C-2,1 -2,-1 0,-3 Z" fill="#30D158" opacity="0.75">
+      <animate attributeName="transform" values="translate(450,-9) rotate(0); translate(600,42) rotate(160); translate(750,92) rotate(320)" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" keyTimes="0;0.5;1" dur="13s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-5 C3,-7 8,-7 11,-5 C14,-3 14,3 11,5 C8,7 3,7 0,5 C-3,3 -3,-3 0,-5 Z" fill="#FF9F0A" opacity="0.8">
+      <animate attributeName="transform" values="translate(550,-14) rotate(0); translate(700,36) rotate(-220); translate(850,86) rotate(-440)" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" keyTimes="0;0.5;1" dur="16s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-4 C2,-6 6,-6 8,-4 C10,-2 10,2 8,4 C6,6 2,6 0,4 C-2,2 -2,-2 0,-4 Z" fill="#FFD60A" opacity="0.7">
+      <animate attributeName="transform" values="translate(650,-11) rotate(0); translate(800,39) rotate(190); translate(950,89) rotate(380)" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.7;0" keyTimes="0;0.5;1" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-3 C2,-5 5,-5 7,-3 C9,-1 9,1 7,3 C5,5 2,5 0,3 C-2,1 -2,-1 0,-3 Z" fill="#FF453A" opacity="0.8">
+      <animate attributeName="transform" values="translate(750,-7) rotate(0); translate(150,43) rotate(-170); translate(300,93) rotate(-340)" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" keyTimes="0;0.5;1" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-4 C3,-6 7,-6 10,-4 C13,-2 13,2 10,4 C7,6 3,6 0,4 C-3,2 -3,-2 0,-4 Z" fill="#63E6BE" opacity="0.75">
+      <animate attributeName="transform" values="translate(850,-13) rotate(0); translate(250,37) rotate(210); translate(400,87) rotate(420)" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" keyTimes="0;0.5;1" dur="15s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,-5 C3,-7 7,-7 10,-5 C13,-3 13,3 10,5 C7,7 3,7 0,5 C-3,3 -3,-3 0,-5 Z" fill="#30D158" opacity="0.7">
+      <animate attributeName="transform" values="translate(50,-10) rotate(0); translate(350,40) rotate(-190); translate(650,90) rotate(-380)" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.7;0" keyTimes="0;0.5;1" dur="14s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
