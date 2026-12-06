@@ -24,9 +24,9 @@
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/leaves-banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/leaves-banner.svg">
-  <img src="./assets/leaves-banner.svg" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/leaves-banner.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/leaves-banner.svg?v=2">
+  <img src="./assets/leaves-banner.svg?v=2" width="100%" alt="">
 </picture>
 
 <picture>
