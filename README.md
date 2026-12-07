@@ -127,15 +127,7 @@
 
 ## `$ stats`
 
-<div align="center">
 
-[![GitHub stats](https://www.gitskins.com/api/section/stats?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
-<br/><br/>
-[![Language stack](https://www.gitskins.com/api/section/stack?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
-<br/><br/>
-[![Trophies](https://www.gitskins.com/api/section/trophies?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
-
-</div>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
