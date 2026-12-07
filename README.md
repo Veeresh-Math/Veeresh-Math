@@ -129,9 +129,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=dracula" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Veeresh-Math&theme=dracula" width="48%">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veeresh-Math&layout=compact&theme=dracula" width="48%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Veeresh-Math&theme=dracula" width="48%">
 
 </div>
 
