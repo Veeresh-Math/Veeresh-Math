@@ -43,13 +43,7 @@
 
 </div>
 
-<div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,docker,git,linux)](https://skillicons.dev)
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="">
 
 ## `$ whoami`
 
