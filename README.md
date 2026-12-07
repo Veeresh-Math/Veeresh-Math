@@ -127,6 +127,20 @@
 
 ## `$ stats`
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true&bg_color=00000000&v=20261207">
+  <img src="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true&v=20261207" width="48%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Veeresh-Math&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&v=20261207">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veeresh-Math&layout=compact&theme=transparent&hide_border=true&v=20261207" width="48%">
+</picture>
+
+</div>
+
 
 
 <img src="./assets/divider.svg" width="100%" alt="">
