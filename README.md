@@ -24,9 +24,9 @@
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/leaves-banner.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/leaves-banner.svg?v=2">
-  <img src="./assets/leaves-banner.svg?v=2" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow-banner.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow-banner.svg?v=2">
+  <img src="./assets/snow-banner.svg?v=2" width="100%" alt="">
 </picture>
 
 <picture>
@@ -37,9 +37,15 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
+[![LinkedIn](https.img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
 [![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=30D158&logoWidth=18)](https://github.com/Veeresh-Math)
 [![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=30D158&label=Views)](https://github.com/Veeresh-Math)
+
+</div>
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,docker,git,linux)](https://skillicons.dev)
 
 </div>
 
@@ -121,26 +127,7 @@
   <img src="./assets/skills.svg" width="100%" alt="Skill bars: Python and AI 92%, TypeScript and React 87%, Agentic AI 89%, Backend 82%, Product UI 80%">
 </picture>
 
-<div align="center">
 
-<table>
-<tr>
-<td align="center" width="20%">![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)</td>
-<td align="center" width="20%">![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)</td>
-<td align="center" width="20%">![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)</td>
-<td align="center" width="20%">![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)</td>
-<td align="center" width="20%">![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)</td>
-</tr>
-<tr>
-<td align="center" width="20%">![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)</td>
-<td align="center" width="20%">![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)</td>
-<td align="center" width="20%">![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)</td>
-<td align="center" width="20%">![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)</td>
-<td align="center" width="20%">![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)</td>
-</tr>
-</table>
-
-</div>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
@@ -148,25 +135,11 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td width="33%">
-  <img src="https://img.shields.io/badge/📊%20Total%20Commits-30+-30D158?style=for-the-badge" alt="Commits">
-</td>
-<td width="33%">
-  <img src="https://img.shields.io/badge/⭐%20Stars%20Earned-2-FFD60A?style=for-the-badge" alt="Stars">
-</td>
-<td width="33%">
-  <img src="https://img.shields.io/badge/📦%20Public%20Repos-7-FF9F0A?style=for-the-badge" alt="Repos">
-</td>
-</tr>
-</table>
-
-<br/><br/>
-
 [![GitHub stats](https://www.gitskins.com/api/section/stats?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
 <br/><br/>
 [![Language stack](https://www.gitskins.com/api/section/stack?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
+<br/><br/>
+[![Trophies](https://www.gitskins.com/api/section/trophies?username=Veeresh-Math&theme=github-dark&style=aura)](https://github.com/Veeresh-Math)
 
 </div>
 
@@ -185,6 +158,12 @@
 ## `$ graph`
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/globe-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/globe.svg">
+  <img alt="3D contribution globe" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/globe.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/rainbow.svg">
@@ -229,8 +208,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=facebook&repo=react&theme=transparent&hide_border=true&bg_color=00000000">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=facebook&repo=react&theme=transparent&hide_border=true" width="48%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true&bg_color=00000000">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true" width="48%">
 </picture>
 
 </div>
