@@ -24,9 +24,9 @@
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow-banner.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow-banner.svg?v=2">
-  <img src="./assets/snow-banner.svg?v=2" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow-banner.svg?v=20261207">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow-banner.svg?v=20261207">
+  <img src="./assets/snow-banner.svg?v=20261207" width="100%" alt="">
 </picture>
 
 <picture>
