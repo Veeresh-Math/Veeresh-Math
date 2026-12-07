@@ -129,9 +129,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=transparent&count_private=true&hide_border=true&bg_color=00000000&v=20261207" width="48%">
+<img src="https://github-readme-stats.vercel.app/api?username=Veeresh-Math&show_icons=true&theme=dracula" width="48%">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veeresh-Math&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&v=20261207" width="48%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veeresh-Math&layout=compact&theme=dracula" width="48%">
 
 </div>
 
