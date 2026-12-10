@@ -24,9 +24,9 @@
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow-banner.svg?v=20261209">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow-banner.svg?v=20261209">
-  <img src="./assets/snow-banner.svg?v=20261209" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow-banner.svg?v=20261210">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow-banner.svg?v=20261210">
+  <img src="./assets/snow-banner.svg?v=20261210" width="100%" alt="">
 </picture>
 
 <picture>
@@ -167,11 +167,11 @@
 
 <br/>
 
-![Activity graph](https://activity-graph.vercel.app/graph?username=Veeresh-Math&theme=github-dark&area=true&hide_border=true&radius=12&v=20261209)
+![Activity graph](https://activity-graph.vercel.app/graph?username=Veeresh-Math&theme=github-dark&area=true&hide_border=true&radius=12&v=20261210)
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Veeresh-Math&hide_border=true&radius=12&background=transparent&date_format=j%20M%20Y&v=20261209" alt="Contribution streak">
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Veeresh-Math&hide_border=true&radius=12&background=transparent&date_format=j%20M%20Y&v=20261210" alt="Contribution streak">
 
 </div>
 
@@ -197,8 +197,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true&bg_color=00000000&v=20261209">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true&v=20261209" width="48%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true&bg_color=00000000&v=20261210">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true&v=20261210" width="48%">
 </picture>
 
 </div>
