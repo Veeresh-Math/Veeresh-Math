@@ -2,7 +2,7 @@ name: 3D Contribution Graph
 
 on:
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "30 18 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,6 +13,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     name: generate-3d-contrib
     steps:
       - uses: actions/checkout@v5
@@ -21,7 +22,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: conf/github-profile-3d-contrib.json
-      - name: Push SVGs to output-3d branch
+      - name: Push SVG to output-3d branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output-3d-contrib

@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Cham.ai Wealth Collective project card">
-  <rect x="1" y="1" width="458" height="228" rx="12" fill="#ffffff" stroke="#d2d2d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Cham.ai — Wealth Collective">
 
-  <text x="24" y="56" font-size="30" font-weight="700" fill="#7d5210">03</text>
-  <line x1="70" y1="32" x2="70" y2="64" stroke="#d2d2d7" stroke-width="1"/>
-  <text x="86" y="46" font-size="18" font-weight="700" fill="#1d1d1f">Cham.ai</text>
-  <text x="86" y="68" font-size="12" fill="#7d5210">Wealth Collective</text>
+<style>
+.sans{font-family:Inter,'SF Pro Display','Segoe UI',system-ui,sans-serif}
+.mono{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes shine{0%{transform:translateX(-90px) skewX(-18deg);opacity:0}18%{opacity:.5}42%,100%{transform:translateX(720px) skewX(-18deg);opacity:0}}
+@keyframes dash{to{stroke-dashoffset:-180}}
+.floaty{animation:floaty 6s ease-in-out infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.shine{animation:shine 6.5s ease-in-out infinite}
+.spark{stroke-dasharray:180;animation:dash 5s linear infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
 
-  <text x="24" y="100" font-size="11.5" fill="#7d5210">&#9733; Fintech &#183; Community wealth &#183; MIT licensed</text>
-  <text x="24" y="122" font-size="12.5" fill="#57544a">Where communities save, invest, and grow together.</text>
-
-  <rect x="24" y="136" width="412" height="40" rx="7" fill="#f1efe8" stroke="#c4bfae"/>
-  <text x="36" y="161" font-size="11"><tspan fill="#7d5210">group pot &#8377;12,400 &#9650;8%</tspan><tspan fill="#57544a"> &#183; 4 members</tspan></text>
-
-  <g font-size="11">
-    <rect x="24" y="190" width="94" height="24" rx="12" fill="#f1efe8" stroke="#c4bfae"/>
-    <text x="36" y="206" fill="#57544a">TypeScript</text>
-    <rect x="128" y="190" width="73" height="24" rx="12" fill="#f1efe8" stroke="#c4bfae"/>
-    <text x="140" y="206" fill="#57544a">Next.js</text>
-    <rect x="211" y="190" width="38" height="24" rx="12" fill="#f1efe8" stroke="#c4bfae"/>
-    <text x="223" y="206" fill="#57544a">AI</text>
-    <rect x="259" y="190" width="73" height="24" rx="12" fill="#f1efe8" stroke="#c4bfae"/>
-    <text x="271" y="206" fill="#57544a">Fintech</text>
-    <rect x="342" y="190" width="45" height="24" rx="12" fill="#f1efe8" stroke="#c4bfae"/>
-    <text x="354" y="206" fill="#57544a">MIT</text>
-  </g>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0066cc"/><stop offset="1" stop-color="#0071e3"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#0066cc" stop-opacity=".38"/><stop offset="1" stop-color="#0066cc" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect width="600" height="300" rx="22"/></clipPath></defs>
+<rect width="600" height="300" rx="22" fill="url(#bg)" stroke="#1d2735" stroke-opacity=".13"/>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="600" height="5" fill="url(#acc)"/><ellipse cx="535" cy="38" rx="190" ry="120" fill="url(#glow)"/><rect x="-40" y="0" width="70" height="300" fill="#ffffff" opacity=".10" class="shine"/><text x="500" y="92" class="sans" font-size="86" font-weight="800" fill="#0066cc" opacity=".13">03</text></g>
+<text x="28" y="42" class="mono" font-size="10" font-weight="700" letter-spacing="2" fill="#0066cc">FEATURED PROJECT · FINTECH · MIT LICENSED</text>
+<text x="28" y="78" class="sans" font-size="31" font-weight="800" letter-spacing="-.6" fill="#141a24">Cham.ai</text>
+<text x="28" y="102" class="sans" font-size="15" font-weight="650" fill="#0066cc">Wealth Collective</text>
+<text x="28" y="126" class="sans" font-size="12.5" fill="#46566d">Where communities save, invest, and grow together — transparently.</text>
+<g class="floaty"><rect x="28" y="138" width="544" height="68" rx="15" fill="#ffffff" stroke="#1d2735" stroke-opacity=".13"/><text x="48" y="158" class="sans" font-size="12" fill="#718096">GROUP POT</text><text x="48" y="184" class="sans" font-size="24" font-weight="800" fill="#141a24">₹12,400</text><text x="168" y="184" class="mono" font-size="13" font-weight="700" fill="#0066cc">▲ 8%</text><path d="M286 184 L340 164 L390 174 L448 146 L552 156" fill="none" stroke="#0071e3" stroke-width="3" class="spark"/><circle cx="448" cy="146" r="5" fill="#0071e3" class="pulse"/><text x="552" y="184" text-anchor="end" class="mono" font-size="11" fill="#718096">4 members</text></g>
+<rect x="28" y="246" width="98" height="28" rx="14" fill="#1d2735" fill-opacity=".07" stroke="#1d2735" stroke-opacity=".16"/><text x="77.0" y="265" text-anchor="middle" class="sans" font-size="11" fill="#46566d">TypeScript</text><rect x="136" y="246" width="76" height="28" rx="14" fill="#1d2735" fill-opacity=".07" stroke="#1d2735" stroke-opacity=".16"/><text x="174.0" y="265" text-anchor="middle" class="sans" font-size="11" fill="#46566d">Next.js</text><rect x="222" y="246" width="42" height="28" rx="14" fill="#1d2735" fill-opacity=".07" stroke="#1d2735" stroke-opacity=".16"/><text x="243.0" y="265" text-anchor="middle" class="sans" font-size="11" fill="#46566d">AI</text><rect x="274" y="246" width="72" height="28" rx="14" fill="#1d2735" fill-opacity=".07" stroke="#1d2735" stroke-opacity=".16"/><text x="310.0" y="265" text-anchor="middle" class="sans" font-size="11" fill="#46566d">Fintech</text><rect x="356" y="246" width="46" height="28" rx="14" fill="#1d2735" fill-opacity=".07" stroke="#1d2735" stroke-opacity=".16"/><text x="379.0" y="265" text-anchor="middle" class="sans" font-size="11" fill="#46566d">MIT</text>
+<text x="572" y="265" text-anchor="end" class="sans" font-size="16" font-weight="750" fill="#0066cc">OPEN ↗</text>
 </svg>

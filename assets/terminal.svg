@@ -1,27 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 208" width="960" height="208" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Terminal whoami: Veeresh Math, AI Engineer and Full-Stack Builder. Open to internships, collaborations, and open source.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Live terminal: Veeresh Math, AI engineer and full-stack builder, open to internships, collaborations, and open source">
+  <style>
+    .mono{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes lineIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes barGlow{0%,100%{opacity:.55}50%{opacity:1}}
+    .l1{animation:lineIn .7s .05s cubic-bezier(.22,1,.36,1) both}
+    .l2{animation:lineIn .7s .55s cubic-bezier(.22,1,.36,1) both}
+    .l3{animation:lineIn .7s 1.15s cubic-bezier(.22,1,.36,1) both}
+    .l4{animation:lineIn .7s 1.85s cubic-bezier(.22,1,.36,1) both}
+    .l5{animation:lineIn .7s 2.55s cubic-bezier(.22,1,.36,1) both}
+    .side{animation:lineIn .8s 1s cubic-bezier(.22,1,.36,1) both}
+    .blink{animation:blink 1.05s steps(1) infinite}
+    .pulse{animation:pulse 2.2s ease-in-out infinite}
+    .glow{animation:barGlow 2.6s ease-in-out infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <defs>
-    <linearGradient id="accentline" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#30d158" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#30d158" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#30d158" stop-opacity="0"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#172033"/><stop offset="1" stop-color="#111827"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#64d2ff" stop-opacity="0"/><stop offset=".5" stop-color="#30d158" stop-opacity=".75"/><stop offset="1" stop-color="#30d158" stop-opacity="0"/></linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a84ff"/><stop offset="1" stop-color="#64d2ff"/></linearGradient>
+    <linearGradient id="barGreen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#30d158"/><stop offset="1" stop-color="#63e6be"/></linearGradient>
+    <linearGradient id="barOrange" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9f0a"/><stop offset="1" stop-color="#ffd60a"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="360" rx="24"/></clipPath>
   </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".14"/>
+  <g clip-path="url(#frame)">
+    <path d="M0 52 H1200 V54 H0 Z" fill="url(#accent)"/>
+    <rect x="0" y="70" width="1200" height="1" fill="#30d158" opacity=".10"><animate attributeName="y" values="62;330;62" dur="10s" repeatCount="indefinite"/></rect>
+    <circle cx="1050" cy="110" r="150" fill="#0a84ff" opacity=".10"/>
+    <circle cx="760" cy="330" r="170" fill="#30d158" opacity=".07"/>
+  </g>
+  <path d="M12 0 H1188 A24 24 0 0 1 1200 24 V56 H0 V24 A24 24 0 0 1 12 0 Z" fill="url(#head)"/>
+  <circle cx="28" cy="28" r="6" fill="#ff5f57"/><circle cx="52" cy="28" r="6" fill="#febc2e"/><circle cx="76" cy="28" r="6" fill="#28c840"/>
+  <text x="600" y="34" text-anchor="middle" class="mono" font-size="12" fill="#93a4bd">veeresh@github — zsh — portfolio</text>
+  <circle cx="1148" cy="28" r="4" fill="#30d158" class="pulse"/>
+  <text x="1136" y="32" text-anchor="end" class="mono" font-size="9" font-weight="700" letter-spacing="1.4" fill="#8cffab">LIVE</text>
 
-  <rect width="960" height="208" rx="12" fill="#1a1d23" stroke="#3a3f48"/>
+  <g class="mono" font-size="15">
+    <g class="l1"><text x="36" y="98"><tspan fill="#30d158">➜</tspan><tspan fill="#8190a8"> ~/github</tspan><tspan fill="#f5f7ff"> whoami</tspan></text></g>
+    <g class="l2"><text x="36" y="128" fill="#dbeafe">Veeresh Math — AI Engineer &amp; Full-Stack Builder</text><text x="36" y="154" fill="#8190a8" font-size="13">shipping practical AI with clean interfaces and dependable systems</text></g>
+    <g class="l3"><text x="36" y="196"><tspan fill="#30d158">➜</tspan><tspan fill="#8190a8"> ~/github</tspan><tspan fill="#f5f7ff"> ls ./selected-work</tspan></text><text x="36" y="226" fill="#9fd3ff" font-size="13">janmitra/ &#160; street-vendor-agent/ &#160; cham-ai/ &#160; descriptai/</text></g>
+    <g class="l4"><text x="36" y="268"><tspan fill="#30d158">➜</tspan><tspan fill="#8190a8"> ~/github</tspan><tspan fill="#f5f7ff"> status --now</tspan></text></g>
+    <g class="l5"><circle cx="44" cy="300" r="5" fill="#30d158" class="pulse"/><text x="58" y="305" fill="#eef3ff">open to internships · collaborations · open source</text><rect x="534" y="290" width="9" height="17" fill="#f5f7ff" class="blink"/></g>
+  </g>
 
-  <path d="M12 0 H948 A12 12 0 0 1 960 12 V44 H0 V12 A12 12 0 0 1 12 0 Z" fill="#242933"/>
-  <circle cx="28" cy="22" r="6" fill="#ff9f0a"/>
-  <circle cx="52" cy="22" r="6" fill="#ffd60a"/>
-  <circle cx="76" cy="22" r="6" fill="#30d158"/>
-  <text x="480" y="26" text-anchor="middle" font-size="12" fill="#86868b">veeresh@github &#8212; zsh &#8212; 96&#215;24</text>
-  <rect x="0" y="44" width="960" height="1" fill="url(#accentline)"/>
-
-  <g font-size="14.5">
-    <text x="32" y="86" fill="#30d158">&#10140; <tspan fill="#86868b">~/github</tspan> <tspan fill="#f5f5f7">whoami</tspan></text>
-    <text x="32" y="120" fill="#f5f5f7">Veeresh Math &#8212; AI Engineer &amp; Full-Stack Builder</text>
-    <text x="32" y="172" fill="#ff453a"><tspan fill="#ff453a">&#9679;</tspan> open to internships &#183; collaborations &#183; open source</text>
-    <rect x="484" y="160" width="9" height="16" fill="#f5f5f7">
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
-    </rect>
+  <g class="side">
+    <rect x="792" y="82" width="354" height="238" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="820" y="116" class="mono" font-size="10" font-weight="700" letter-spacing="2" fill="#8190a8">BUILD QUEUE</text>
+    <g class="mono" font-size="12">
+      <text x="820" y="152" fill="#dbeafe">AI AGENTS</text><text x="1118" y="152" text-anchor="end" fill="#8cffab">82%</text>
+      <rect x="820" y="164" width="298" height="8" rx="4" fill="#ffffff" fill-opacity=".10"/>
+      <rect x="820" y="164" width="244" height="8" rx="4" fill="url(#barGreen)" class="glow"><animate attributeName="width" values="0;244" dur="1.3s" begin="1.25s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+      <text x="820" y="206" fill="#dbeafe">FULL-STACK SAAS</text><text x="1118" y="206" text-anchor="end" fill="#9fd3ff">64%</text>
+      <rect x="820" y="218" width="298" height="8" rx="4" fill="#ffffff" fill-opacity=".10"/>
+      <rect x="820" y="218" width="191" height="8" rx="4" fill="url(#barBlue)" class="glow"><animate attributeName="width" values="0;191" dur="1.3s" begin="1.45s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+      <text x="820" y="260" fill="#dbeafe">UI / UX SYSTEMS</text><text x="1118" y="260" text-anchor="end" fill="#ffc46b">71%</text>
+      <rect x="820" y="272" width="298" height="8" rx="4" fill="#ffffff" fill-opacity=".10"/>
+      <rect x="820" y="272" width="212" height="8" rx="4" fill="url(#barOrange)" class="glow"><animate attributeName="width" values="0;212" dur="1.3s" begin="1.65s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+    </g>
+    <text x="820" y="304" class="mono" font-size="10" fill="#8190a8">ship · review · refine · repeat</text>
   </g>
 </svg>

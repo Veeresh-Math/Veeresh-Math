@@ -1,216 +1,135 @@
 <!--
-  DESIGN SYSTEM — Apple-inspired
+  VEERESH MATH — AURORA GLASS PROFILE SYSTEM
   ─────────────────────────────────────────────
-  Dark Mode
-  page      #0f1218   Apple dark background
-  wall      #1a1d23   card
-  surface   #242933   raised
-  fill      #f5f5f7   primary text
-  text      #f5f5f7 / #a1a1aa / #86868b
-  accents   green #30d158 · yellow #ffd60a · orange #ff9f0a
-            mint #63e6be · red #ff453a
-  Light Mode
-  page      #f5f5f7   Apple light background
-  wall      #ffffff   card
-  surface   #f5f5f7   raised
-  fill      #1d1d1f   primary text
-  text      #1d1d1f / #6e6e73 / #86868b
-  accents   green #248a3d · yellow #b8860b · orange #c25600
-            mint #00a88e · red #ff3b30
-  type      JetBrains Mono everywhere
-  radii     5–14px cards · 999px chips
-  motion    first frame = complete picture
-            crossfade > clip · calm, slow
+  Dark:  #05070d page · #0b1220 panel · #f5f7ff text
+         blue #0a84ff · cyan #64d2ff · green #30d158
+         mint #63e6be · purple #bf5af2 · orange #ff9f0a
+  Light: #f5f7fb page · #ffffff panel · #141a24 text
+         blue #0066cc · green #248a3d · orange #c25600
+  Type:  Inter / SF Pro for display · JetBrains Mono for system labels
+  Motion: aurora drift, typing, pulses, shine sweeps, bar growth.
+          Every animation is decorative; the first frame remains complete.
+          Reduced-motion is respected inside the SVG assets.
 -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snow-banner.svg?v=20261215">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/snow-banner.svg?v=20261215">
-  <img src="./assets/snow-banner.svg?v=20261215" width="100%" alt="">
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg">
-  <img alt="Veeresh Math — AI Engineer and Full-Stack Builder. Open to opportunities." src="./assets/hero.svg" width="100%">
+  <img alt="Veeresh Math — AI engineer and full-stack builder. Open to opportunities." src="./assets/hero.svg" width="100%">
 </picture>
 
 <div align="center">
 
-[![LinkedIn](https.img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
-[![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=30D158&logoWidth=18)](https://github.com/Veeresh-Math)
-[![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=30D158&label=Views)](https://github.com/Veeresh-Math)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=18)](https://www.linkedin.com/in/veereshmath/)
+[![Follow](https://img.shields.io/github/followers/Veeresh-Math?style=for-the-badge&logo=github&label=Follow&color=248A3D&logoWidth=18)](https://github.com/Veeresh-Math)
+[![Profile views](https://komarev.com/ghpvc/?username=Veeresh-Math&style=for-the-badge&color=0A84FF&label=Views)](https://github.com/Veeresh-Math)
 
 </div>
 
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ticker.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/ticker.svg">
+  <img alt="Now building agents, shipping full-stack products, and designing calm interfaces" src="./assets/ticker.svg" width="100%">
+</picture>
 
 ## `$ whoami`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/terminal.svg">
-  <img src="./assets/terminal.svg" width="100%" alt="Terminal introduction: Veeresh Math, AI Engineer and Full-Stack Builder. Open to internships, collaborations, and open source.">
+  <img alt="Live terminal: Veeresh Math is an AI engineer and full-stack builder, open to internships, collaborations, and open source." src="./assets/terminal.svg" width="100%">
 </picture>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## `$ neofetch`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/neofetch.svg">
-  <img src="./assets/neofetch.svg" width="100%" alt="Neofetch-style system info: role, focus, languages, frameworks, public repos, Karnataka India.">
-</picture>
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## `$ currently building`
-
-<div align="center">
+## `$ ls ./selected-work`
 
 <table>
 <tr>
-<td width="33%" align="center">
-  <img src="https://img.shields.io/badge/🤖%20AI%20Agents-In%20Progress-30D158?style=for-the-badge" alt="AI Agents">
-</td>
-<td width="33%" align="center">
-  <img src="https://img.shields.io/badge/⚡%20Full--Stack-SaaS-FF9F0A?style=for-the-badge" alt="Full-Stack SaaS">
-</td>
-<td width="33%" align="center">
-  <img src="https://img.shields.io/badge/🎨%20UI%2FUX-Design-63E6BE?style=for-the-badge" alt="UI/UX Design">
-</td>
-</tr>
-</table>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## `$ ls ./work`
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Veeresh-Math/JanMitra-AI-Scheme-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-01.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-01.svg"><img src="./assets/proj-01.svg" width="100%" alt="JanMitra — AI Scheme Assistant. AICTE IBM SkillsBuild internship project."></picture></a></td>
-<td width="50%"><a href="https://github.com/Veeresh-Math/Street-Vendor-Digitalization-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-02.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-02.svg"><img src="./assets/proj-02.svg" width="100%" alt="Street Vendor Digitalization Agent — multilingual social-impact agent."></picture></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/JanMitra-AI-Scheme-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-01.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-01.svg"><img src="./assets/proj-01.svg" width="100%" alt="JanMitra — AI scheme assistant that helps people find government schemes they qualify for."></picture></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/Street-Vendor-Digitalization-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-02.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-02.svg"><img src="./assets/proj-02.svg" width="100%" alt="Street Vendor Digitalization Agent — a multilingual social-impact agent"></picture></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/Veeresh-Math/chama-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-03.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-03.svg"><img src="./assets/proj-03.svg" width="100%" alt="Cham.ai — AI-powered wealth collective, fintech, MIT licensed."></picture></a></td>
-<td width="50%"><a href="https://github.com/Veeresh-Math/DescriptAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-04.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-04.svg"><img src="./assets/proj-04.svg" width="100%" alt="DescriptAI — AI product description generator for e-commerce."></picture></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/chama-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-03.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-03.svg"><img src="./assets/proj-03.svg" width="100%" alt="Cham.ai — an AI-powered wealth collective for communities."></picture></a></td>
+<td width="50%"><a href="https://github.com/Veeresh-Math/DescriptAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-04.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/proj-04.svg"><img src="./assets/proj-04.svg" width="100%" alt="DescriptAI — bulk AI product-description generator for e-commerce."></picture></a></td>
 </tr>
 </table>
 
 <details>
-<summary><b>Archive — more builds</b></summary>
+<summary><b>Archive — more experiments in the lab</b></summary>
 <br/>
 
 | Project | What it does | Stack |
 |---|---|---|
-| [DescriptAI Pro](https://github.com/Veeresh-Math/descriptai-pro) | Free-forever SaaS on free-tier infra only | Next.js · HF · Cloudflare |
+| [DescriptAI Pro](https://github.com/Veeresh-Math/descriptai-pro) | Free-forever SaaS on free-tier infrastructure | Next.js · Hugging Face · Cloudflare |
 | [RAG Practice](https://github.com/Veeresh-Math/ragpractice) | Retrieval-augmented generation experiments | Python |
 
 </details>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## `$ skills`
+## `$ skills --matrix`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/skills.svg">
-  <img src="./assets/skills.svg" width="100%" alt="Skill bars: Python and AI 92%, TypeScript and React 87%, Agentic AI 89%, Backend 82%, Product UI 80%">
+  <img alt="Skill matrix: Python and AI 92 percent, TypeScript and React 87 percent, Agentic AI 89 percent, backend 82 percent, product UI 80 percent. Language mix: TypeScript 50 percent, Python 33 percent." src="./assets/skills.svg" width="100%">
 </picture>
-
-
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## `$ stats`
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Veeresh-Math&theme=dracula" width="48%">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Veeresh-Math&theme=dracula" width="48%">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&logoWidth=16)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&logoWidth=16)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB&logoWidth=16)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white&logoWidth=16)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&logoWidth=16)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&logoWidth=16)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&logoWidth=16)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&logoWidth=16)
 
 </div>
 
-
-
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## `$ wrapped`
+## `$ wrapped --2026`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wrapped.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/wrapped.svg">
-  <img src="./assets/wrapped.svg" width="100%" alt="GitHub Wrapped: 35 contributions, 30 commits, 7 public repos, 2 stars earned, language split TypeScript 50%, Python 33%.">
+  <img alt="GitHub Wrapped 2026: 35 contributions, 30 commits, 7 public repositories, 2 stars earned. TypeScript 50 percent, Python 33 percent." src="./assets/wrapped.svg" width="100%">
 </picture>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## `$ graph`
+## `$ contribution_universe`
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/globe-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/globe.svg">
-  <img alt="3D contribution globe" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/globe.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/rainbow.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/night.svg">
-  <img alt="3D contribution graph — a year of GitHub activity as a glowing night landscape" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/rainbow.svg" width="100%">
-</picture>
+<img alt="Animated 3D contribution city generated from Veeresh Math's GitHub activity" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/night.svg" width="100%">
 
 <br/>
 
-![Activity graph](https://activity-graph.vercel.app/graph?username=Veeresh-Math&theme=github-dark&area=true&hide_border=true&radius=12&v=20261215)
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Veeresh-Math&hide_border=true&radius=12&background=transparent&date_format=j%20M%20Y&v=20261215" alt="Contribution streak">
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## `$ snake`
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output/github-snake-dark.svg" />
-  <img alt="Animated contribution snake eating the contribution graph" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Animated snake eating through Veeresh Math's contribution graph" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-<sub>Regenerates daily · 3D terrain regenerates daily · stats update live</sub>
+<sub>3D city + snake regenerate automatically · built from real public activity</sub>
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## `$ featured stars`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true&bg_color=00000000&v=20261215">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Veeresh-Math&repo=JanMitra-AI-Scheme-Assistant&theme=transparent&hide_border=true&v=20261215" width="48%">
-</picture>
-
-</div>
+> **Design principle:** complex AI should feel calm. I build useful systems, explain them clearly, and refine the experience until the technology disappears behind the outcome.
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
-## `$ contact`
+## `$ contact --open`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/connect.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/connect.svg">
-  <img src="./assets/connect.svg" width="100%" alt="Open to AI/ML internships, full-stack roles, and collaborations. Reach me on LinkedIn.">
+  <img alt="Open to AI and machine-learning internships, full-stack roles, and collaborations. Reach Veeresh Math on LinkedIn." src="./assets/connect.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -222,8 +141,8 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=30D158,63E6BE,FFD60A&height=120&section=footer&animation=fadeIn" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0A84FF,30D158,64D2FF&height=110&section=footer&animation=fadeIn" width="100%" alt="">
 
-<sub>Designed &amp; built by Veeresh Math</sub>
+<sub>Designed &amp; built by Veeresh Math · Aurora Glass system</sub>
 
 </div>

@@ -1,48 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="GitHub Wrapped 2026 for Veeresh Math">
-  <rect width="960" height="420" rx="14" fill="#0f1218" stroke="#3a3f48"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="GitHub wrapped 2026: 35 contributions, 30 commits, 7 public repositories, 2 stars earned">
+  <style>
+    .sans{font-family:Inter,'SF Pro Display','Segoe UI',system-ui,sans-serif}
+    .mono{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes dash{to{stroke-dashoffset:-220}}
+    .rise{animation:rise .85s cubic-bezier(.22,1,.36,1) both}
+    .r2{animation-delay:.12s}.r3{animation-delay:.24s}.r4{animation-delay:.36s}
+    .pulse{animation:pulse 2.5s ease-in-out infinite}
+    .spark{stroke-dasharray:220;animation:dash 6s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#30d158"/><stop offset=".55" stop-color="#ffd60a"/><stop offset="1" stop-color="#ff9f0a"/></linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".14"/>
+  <circle cx="1100" cy="20" r="190" fill="#0a84ff" opacity=".10"/>
+  <circle cx="60" cy="390" r="170" fill="#30d158" opacity=".08"/>
+  <text x="600" y="52" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="5" fill="#8190a8">GITHUB WRAPPED</text>
+  <text x="600" y="104" text-anchor="middle" class="sans" font-size="46" font-weight="800" letter-spacing="6" fill="#f5f7ff">2026</text>
+  <text x="600" y="132" text-anchor="middle" class="sans" font-size="13" fill="#30d158">your year in code, Veeresh</text>
 
-  <text x="480" y="54" text-anchor="middle" font-size="13" fill="#86868b" letter-spacing="6">GITHUB WRAPPED</text>
-  <text x="480" y="102" text-anchor="middle" font-size="40" font-weight="700" fill="#f5f5f7">2 0 2 6</text>
-  <text x="480" y="130" text-anchor="middle" font-size="13" fill="#30d158">your year in code, Veeresh</text>
-
-  <g font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace">
-    <rect x="40" y="156" width="200" height="120" rx="9" fill="#242933" stroke="#3a3f48"/>
-    <text x="140" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#30d158">35</text>
-    <text x="140" y="246" text-anchor="middle" font-size="12.5" fill="#a1a1aa">contributions</text>
-    <text x="140" y="264" text-anchor="middle" font-size="10.5" fill="#86868b">all-time public</text>
-
-    <rect x="264" y="156" width="200" height="120" rx="9" fill="#242933" stroke="#3a3f48"/>
-    <text x="364" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#ffd60a">30</text>
-    <text x="364" y="246" text-anchor="middle" font-size="12.5" fill="#a1a1aa">commits</text>
-    <text x="364" y="264" text-anchor="middle" font-size="10.5" fill="#86868b">shipped this year</text>
-
-    <rect x="488" y="156" width="200" height="120" rx="9" fill="#242933" stroke="#3a3f48"/>
-    <text x="588" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#ff9f0a">7</text>
-    <text x="588" y="246" text-anchor="middle" font-size="12.5" fill="#a1a1aa">public repos</text>
-    <text x="588" y="264" text-anchor="middle" font-size="10.5" fill="#86868b">5 original &#183; 1 fork &#183; 1 profile</text>
-
-    <rect x="712" y="156" width="208" height="120" rx="9" fill="#242933" stroke="#3a3f48"/>
-    <text x="816" y="214" text-anchor="middle" font-size="42" font-weight="700" fill="#63e6be">2</text>
-    <text x="816" y="246" text-anchor="middle" font-size="12.5" fill="#a1a1aa">stars earned</text>
-    <text x="816" y="264" text-anchor="middle" font-size="10.5" fill="#86868b">from the community</text>
+  <g class="rise">
+    <rect x="40" y="158" width="264" height="132" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="172" y="222" text-anchor="middle" class="sans" font-size="46" font-weight="800" fill="#30d158">35</text>
+    <text x="172" y="250" text-anchor="middle" class="sans" font-size="13" fill="#aab6c8">contributions</text>
+    <text x="172" y="270" text-anchor="middle" class="mono" font-size="9.5" fill="#718096">ALL-TIME PUBLIC</text>
+    <path d="M70 282 H274" stroke="#30d158" stroke-opacity=".35" stroke-dasharray="220" class="spark"/>
+  </g>
+  <g class="rise r2">
+    <rect x="328" y="158" width="264" height="132" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="460" y="222" text-anchor="middle" class="sans" font-size="46" font-weight="800" fill="#ffd60a">30</text>
+    <text x="460" y="250" text-anchor="middle" class="sans" font-size="13" fill="#aab6c8">commits</text>
+    <text x="460" y="270" text-anchor="middle" class="mono" font-size="9.5" fill="#718096">SHIPPED THIS YEAR</text>
+    <path d="M358 282 H562" stroke="#ffd60a" stroke-opacity=".35" stroke-dasharray="220" class="spark"/>
+  </g>
+  <g class="rise r3">
+    <rect x="616" y="158" width="264" height="132" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="748" y="222" text-anchor="middle" class="sans" font-size="46" font-weight="800" fill="#ff9f0a">7</text>
+    <text x="748" y="250" text-anchor="middle" class="sans" font-size="13" fill="#aab6c8">public repos</text>
+    <text x="748" y="270" text-anchor="middle" class="mono" font-size="9.5" fill="#718096">5 ORIGINAL · 1 FORK · 1 PROFILE</text>
+    <path d="M646 282 H850" stroke="#ff9f0a" stroke-opacity=".35" stroke-dasharray="220" class="spark"/>
+  </g>
+  <g class="rise r4">
+    <rect x="904" y="158" width="256" height="132" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="1032" y="222" text-anchor="middle" class="sans" font-size="46" font-weight="800" fill="#63e6be">2</text>
+    <text x="1032" y="250" text-anchor="middle" class="sans" font-size="13" fill="#aab6c8">stars earned</text>
+    <text x="1032" y="270" text-anchor="middle" class="mono" font-size="9.5" fill="#718096">FROM THE COMMUNITY</text>
+    <path d="M934 282 H1130" stroke="#63e6be" stroke-opacity=".35" stroke-dasharray="220" class="spark"/>
   </g>
 
-  <text x="40" y="318" font-size="12" fill="#86868b" letter-spacing="2">LANGUAGE SPLIT</text>
-  <g>
-    <rect x="40" y="332" width="880" height="20" rx="5" fill="#211d18"/>
-    <path d="M45 332 H480 V352 H45 A5 5 0 0 1 40 347 V337 A5 5 0 0 1 45 332 Z" fill="#30d158"/>
-    <rect x="480" y="332" width="290" height="20" fill="#ffd60a"/>
-    <path d="M770 332 H915 A5 5 0 0 1 920 337 V347 A5 5 0 0 1 915 352 H770 Z" fill="#ff9f0a"/>
+  <text x="40" y="330" class="mono" font-size="10" font-weight="700" letter-spacing="2.5" fill="#8190a8">LANGUAGE SPLIT</text>
+  <rect x="40" y="344" width="1120" height="22" rx="8" fill="#ffffff" fill-opacity=".08"/>
+  <path d="M48 344 H608 V366 H48 A8 8 0 0 1 40 358 V352 A8 8 0 0 1 48 344 Z" fill="#0a84ff"><animate attributeName="opacity" values=".75;1;.75" dur="3.2s" repeatCount="indefinite"/></path>
+  <rect x="608" y="344" width="369" height="22" fill="#30d158"><animate attributeName="opacity" values="1;.78;1" dur="3.2s" repeatCount="indefinite"/></rect>
+  <path d="M977 344 H1152 A8 8 0 0 1 1160 352 V358 A8 8 0 0 1 1152 366 H977 Z" fill="#ff9f0a"><animate attributeName="opacity" values=".8;1;.8" dur="3.2s" repeatCount="indefinite"/></path>
+  <g class="sans" font-size="12">
+    <rect x="40" y="382" width="11" height="11" rx="3" fill="#0a84ff"/><text x="58" y="392" fill="#aab6c8">TypeScript 50%</text>
+    <rect x="220" y="382" width="11" height="11" rx="3" fill="#30d158"/><text x="238" y="392" fill="#aab6c8">Python 33%</text>
+    <rect x="380" y="382" width="11" height="11" rx="3" fill="#ff9f0a"/><text x="398" y="392" fill="#aab6c8">Other 17%</text>
   </g>
-  <g font-size="12">
-    <rect x="40" y="368" width="11" height="11" rx="3" fill="#30d158"/>
-    <text x="57" y="378" fill="#a1a1aa">TypeScript 50%</text>
-    <rect x="200" y="368" width="11" height="11" rx="3" fill="#ffd60a"/>
-    <text x="217" y="378" fill="#a1a1aa">Python 33%</text>
-    <rect x="340" y="368" width="11" height="11" rx="3" fill="#ff9f0a"/>
-    <text x="357" y="378" fill="#a1a1aa">Other 17%</text>
-    <text x="920" y="378" text-anchor="end" fill="#86868b" font-size="11">Jan &#8211; Dec 2026</text>
-  </g>
-
-  <text x="480" y="408" text-anchor="middle" font-size="11.5" fill="#86868b">from first commit to full agent stack &#8212; the year of building</text>
+  <text x="600" y="408" text-anchor="middle" class="sans" font-size="11.5" fill="#718096">from first commit to a full agent stack — the year of building</text>
 </svg>

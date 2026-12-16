@@ -1,36 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Technical skill levels">
-  <rect width="960" height="340" rx="12" fill="#f5f5f7" stroke="#d2d2d7"/>
-
-  <text x="40" y="50" font-size="17" font-weight="700" fill="#1d1d1f" letter-spacing="2">TECHNICAL ARSENAL</text>
-  <text x="40" y="74" font-size="12" fill="#6e6e73">What the code actually says I do</text>
-  <line x1="40" y1="88" x2="920" y2="88" stroke="#d2d2d7" stroke-width="1"/>
-
-  <g font-size="13">
-    <text x="40" y="124" fill="#57544a">Python &#183; AI / LLMs</text>
-    <rect x="284" y="112" width="572" height="10" rx="5" fill="#f1efe8"/>
-    <rect x="284" y="112" width="526" height="10" rx="5" fill="#248a3d"/>
-    <text x="920" y="124" text-anchor="end" fill="#248a3d" font-weight="700">92%</text>
-
-    <text x="40" y="166" fill="#57544a">TypeScript &#183; React / Next.js</text>
-    <rect x="284" y="154" width="572" height="10" rx="5" fill="#f1efe8"/>
-    <rect x="284" y="154" width="498" height="10" rx="5" fill="#7d5210"/>
-    <text x="920" y="166" text-anchor="end" fill="#7d5210" font-weight="700">87%</text>
-
-    <text x="40" y="208" fill="#57544a">Agentic AI &#183; RAG &#183; Prompt Eng.</text>
-    <rect x="284" y="196" width="572" height="10" rx="5" fill="#f1efe8"/>
-    <rect x="284" y="196" width="509" height="10" rx="5" fill="#964426"/>
-    <text x="920" y="208" text-anchor="end" fill="#964426" font-weight="700">89%</text>
-
-    <text x="40" y="250" fill="#57544a">FastAPI &#183; Node &#183; PostgreSQL</text>
-    <rect x="284" y="238" width="572" height="10" rx="5" fill="#f1efe8"/>
-    <rect x="284" y="238" width="469" height="10" rx="5" fill="#1d5c66"/>
-    <text x="920" y="250" text-anchor="end" fill="#1d5c66" font-weight="700">82%</text>
-
-    <text x="40" y="292" fill="#57544a">Product UI &#183; Design Systems</text>
-    <rect x="284" y="280" width="572" height="10" rx="5" fill="#f1efe8"/>
-    <rect x="284" y="280" width="458" height="10" rx="5" fill="#8a3e5e"/>
-    <text x="920" y="292" text-anchor="end" fill="#8a3e5e" font-weight="700">80%</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="Technical skills: Python and AI 92 percent, TypeScript and React 87 percent, Agentic AI 89 percent, Backend 82 percent, Product UI 80 percent">
+  <style>
+    .sans{font-family:Inter,'SF Pro Display','Segoe UI',system-ui,sans-serif}
+    .mono{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes glow{0%,100%{opacity:.65}50%{opacity:1}}
+    @keyframes spinSlow{from{transform:rotate(-90deg)}to{transform:rotate(270deg)}}
+    .rise{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
+    .glow{animation:glow 2.8s ease-in-out infinite}
+    .donut{transform-origin:1032px 212px;animation:spinSlow 36s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+    <linearGradient id="gGreen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#248a3d"/><stop offset="1" stop-color="#00a88e"/></linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0066cc"/><stop offset="1" stop-color="#0071e3"/></linearGradient>
+    <linearGradient id="gPurple" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8944d6"/><stop offset="1" stop-color="#d7004f"/></linearGradient>
+    <linearGradient id="gMint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#007a87"/><stop offset="1" stop-color="#00a88e"/></linearGradient>
+    <linearGradient id="gOrange" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c25600"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
+  </defs>
+  <rect width="1200" height="390" rx="24" fill="url(#bg)" stroke="#1d2735" stroke-opacity=".14"/>
+  <circle cx="1120" cy="30" r="180" fill="#0066cc" opacity=".08"/>
+  <circle cx="90" cy="360" r="160" fill="#248a3d" opacity=".08"/>
+  <g class="rise">
+    <text x="40" y="52" class="sans" font-size="22" font-weight="800" letter-spacing="2" fill="#141a24">TECHNICAL ARSENAL</text>
+    <text x="40" y="78" class="sans" font-size="13" fill="#5f6d82">What the code actually says I do</text>
+    <rect x="1014" y="34" width="126" height="28" rx="14" fill="#30d158" fill-opacity=".13" stroke="#248a3d" stroke-opacity=".45"/>
+    <text x="1077" y="53" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1" fill="#137333">SHIP-PROVEN ✓</text>
+    <line x1="40" y1="96" x2="1160" y2="96" stroke="#1d2735" stroke-opacity=".11"/>
   </g>
 
-  <text x="40" y="326" font-size="10.5" fill="#6e6e73">Self-assessed &#183; validated by shipped projects</text>
+  <g class="sans" font-size="14">
+    <text x="40" y="140" fill="#34445c">Python · AI / LLMs</text>
+    <rect x="292" y="126" width="500" height="12" rx="6" fill="#1d2735" fill-opacity=".09"/>
+    <rect x="292" y="126" width="460" height="12" rx="6" fill="url(#gGreen)" class="glow"><animate attributeName="width" values="0;460" dur="1.4s" begin=".15s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+    <text x="808" y="140" class="mono" font-size="14" font-weight="800" fill="#007a5e">92%</text>
+
+    <text x="40" y="190" fill="#34445c">TypeScript · React / Next.js</text>
+    <rect x="292" y="176" width="500" height="12" rx="6" fill="#1d2735" fill-opacity=".09"/>
+    <rect x="292" y="176" width="435" height="12" rx="6" fill="url(#gBlue)" class="glow"><animate attributeName="width" values="0;435" dur="1.4s" begin=".3s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+    <text x="808" y="190" class="mono" font-size="14" font-weight="800" fill="#64d2ff">87%</text>
+
+    <text x="40" y="240" fill="#34445c">Agentic AI · RAG · Prompt Eng.</text>
+    <rect x="292" y="226" width="500" height="12" rx="6" fill="#1d2735" fill-opacity=".09"/>
+    <rect x="292" y="226" width="445" height="12" rx="6" fill="url(#gPurple)" class="glow"><animate attributeName="width" values="0;445" dur="1.4s" begin=".45s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+    <text x="808" y="240" class="mono" font-size="14" font-weight="800" fill="#7a2fa0">89%</text>
+
+    <text x="40" y="290" fill="#34445c">FastAPI · Node · PostgreSQL</text>
+    <rect x="292" y="276" width="500" height="12" rx="6" fill="#1d2735" fill-opacity=".09"/>
+    <rect x="292" y="276" width="410" height="12" rx="6" fill="url(#gMint)" class="glow"><animate attributeName="width" values="0;410" dur="1.4s" begin=".6s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+    <text x="808" y="290" class="mono" font-size="14" font-weight="800" fill="#63e6be">82%</text>
+
+    <text x="40" y="340" fill="#34445c">Product UI · Design Systems</text>
+    <rect x="292" y="326" width="500" height="12" rx="6" fill="#1d2735" fill-opacity=".09"/>
+    <rect x="292" y="326" width="400" height="12" rx="6" fill="url(#gOrange)" class="glow"><animate attributeName="width" values="0;400" dur="1.4s" begin=".75s" fill="freeze" calcMode="spline" keySplines="0 .9 .25 1"/></rect>
+    <text x="808" y="340" class="mono" font-size="14" font-weight="800" fill="#9a6a00">80%</text>
+  </g>
+<g class="rise">
+  <rect x="858" y="116" width="302" height="238" rx="20" fill="#ffffff" fill-opacity=".78" stroke="#1d2735" stroke-opacity=".12"/>
+  <text x="886" y="150" class="mono" font-size="10" font-weight="700" letter-spacing="2" fill="#5f6d82">LANGUAGE MIX</text>
+  <g class="donut" fill="none" stroke-width="24">
+    <circle cx="1032" cy="212" r="54" stroke="#c25600" stroke-dasharray="57.7 281.5"/>
+    <circle cx="1032" cy="212" r="54" stroke="#248a3d" stroke-dasharray="112 227.3" stroke-dashoffset="-57.7"/>
+    <circle cx="1032" cy="212" r="54" stroke="#0066cc" stroke-dasharray="169.7 169.6" stroke-dashoffset="-169.7"/>
+  </g>
+  <circle cx="1032" cy="212" r="39" fill="#ffffff"/>
+  <text x="1032" y="209" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#141a24">TS + PY</text>
+  <text x="1032" y="230" text-anchor="middle" class="mono" font-size="9" fill="#5f6d82">83% CORE</text>
+  <g class="sans" font-size="11" fill="#46566d">
+    <circle cx="886" cy="288" r="4" fill="#0a84ff"/><text x="898" y="292">TypeScript 50%</text>
+    <circle cx="886" cy="312" r="4" fill="#30d158"/><text x="898" y="316">Python 33%</text>
+    <circle cx="1030" cy="288" r="4" fill="#ff9f0a"/><text x="1042" y="292">Other 17%</text>
+  </g>
+  <text x="886" y="338" class="mono" font-size="9.5" fill="#66758a">one stack for products · one for intelligence</text>
+</g>
+  <text x="40" y="372" class="sans" font-size="11.5" fill="#66758a">Self-assessed honestly · validated by shipped projects, not certificates alone</text>
 </svg>
