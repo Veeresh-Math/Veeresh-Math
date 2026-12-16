@@ -164,11 +164,22 @@
 
 ## `$ contribution_universe`
 
-<sub>Your year in code, visualized three ways — a 3D city, a hungry snake, and an arcade.</sub>
+<sub>Your year in code, visualized four ways — a galaxy, a 3D city, a hungry snake, and an arcade.</sub>
 
 <br/>
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/constellation-output/constellation.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/constellation-output/constellation-light.svg">
+  <img alt="The Contribution Galaxy — Veeresh Math's last 365 days as stars, brightness equals contribution count" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/constellation-output/constellation.svg" width="100%">
+</picture>
+
+<sub>signature constellation — your year as a galaxy, regenerated every 12 hours</sub>
+
+<br/>
+<br/>
 
 <img alt="Animated rainbow 3D contribution city generated from Veeresh Math's GitHub activity" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/output-3d-contrib/rainbow.svg" width="100%">
 
