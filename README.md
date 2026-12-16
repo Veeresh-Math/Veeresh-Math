@@ -32,6 +32,19 @@
 
 <br/>
 
+<div align="center">
+<table align="center">
+<tr>
+<td align="center"><a href="https://github.com/Veeresh-Math#-ls-selected-work"><img src="https://skillicons.dev/icons?i=react" width="52" height="52" alt="Work"></a><br/><sub><b>WORK</b></sub></td>
+<td align="center"><a href="https://github.com/Veeresh-Math#-skills---matrix"><img src="https://skillicons.dev/icons?i=ts" width="52" height="52" alt="Stack"></a><br/><sub><b>STACK</b></sub></td>
+<td align="center"><a href="https://github.com/Veeresh-Math#-contribution_universe"><img src="https://skillicons.dev/icons?i=py" width="52" height="52" alt="Galaxy"></a><br/><sub><b>GALAXY</b></sub></td>
+<td align="center"><a href="https://github.com/Veeresh-Math#-contact---open"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="Contact"></a><br/><sub><b>CONTACT</b></sub></td>
+</tr>
+</table>
+</div>
+
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ticker.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/ticker.svg">
@@ -147,12 +160,16 @@
 </picture>
 </td>
 <td width="50%" valign="top">
-<img alt="Contribution activity graph" src="https://activity-graph.vercel.app/graph?username=Veeresh-Math&bg_color=transparent&color=46566d&line=0a84ff&point=30d158&area=true&hide_border=true&radius=12" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/monthly-output/monthly-bars.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/monthly-output/monthly-bars-light.svg">
+  <img alt="Monthly contribution rhythm for the last 12 months" src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/monthly-output/monthly-bars.svg" width="100%">
+</picture>
 </td>
 </tr>
 </table>
 
-<sub>live — streak &amp; activity, straight from GitHub</sub>
+<sub>live — streak &amp; monthly rhythm, straight from GitHub</sub>
 
 </div>
 
