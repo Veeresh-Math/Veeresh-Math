@@ -8,13 +8,13 @@
     <rect width="1200" height="64" fill="url(#bg)"/>
     <g class="mono" font-size="12" font-weight="700" letter-spacing="2.2">
       <g fill="#243b57">
-        <animateTransform attributeName="transform" type="translate" values="0 0;-1040 0" dur="24s" repeatCount="indefinite"/>
-        <text x="150" y="39">BUILDING AGENTS</text><text x="338" y="39" fill="#30d158">◆</text>
-        <text x="378" y="39">SHIPPING FULL-STACK PRODUCTS</text><text x="692" y="39" fill="#0a84ff">◆</text>
-        <text x="732" y="39">DESIGNING CALM INTERFACES</text><text x="1012" y="39" fill="#ff9f0a">◆</text>
-        <text x="1190" y="39">BUILDING AGENTS</text><text x="1378" y="39" fill="#30d158">◆</text>
-        <text x="1418" y="39">SHIPPING FULL-STACK PRODUCTS</text><text x="1732" y="39" fill="#0a84ff">◆</text>
-        <text x="1772" y="39">DESIGNING CALM INTERFACES</text><text x="2052" y="39" fill="#ff9f0a">◆</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-902 0" dur="24s" repeatCount="indefinite"/>
+        <text x="168" y="39">BUILDING AGENTS</text><text x="356" y="39" fill="#30d158">◆</text>
+        <text x="396" y="39">SHIPPING FULL-STACK PRODUCTS</text><text x="710" y="39" fill="#0a84ff">◆</text>
+        <text x="750" y="39">DESIGNING CALM INTERFACES</text><text x="1030" y="39" fill="#ff9f0a">◆</text>
+        <text x="1070" y="39">BUILDING AGENTS</text><text x="1258" y="39" fill="#30d158">◆</text>
+        <text x="1298" y="39">SHIPPING FULL-STACK PRODUCTS</text><text x="1612" y="39" fill="#0a84ff">◆</text>
+        <text x="1652" y="39">DESIGNING CALM INTERFACES</text><text x="1932" y="39" fill="#ff9f0a">◆</text>
       </g>
     </g>
     <rect x="0" y="0" width="132" height="64" fill="#ffffff" fill-opacity="1"/>
