@@ -107,11 +107,16 @@
 <br/>
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,docker,git,tailwind&theme=dark&perline=5">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,docker,git,tailwind&theme=light&perline=5">
-  <img alt="Core stack icons: Python, TypeScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Docker, Git, Tailwind CSS" src="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,docker,git,tailwind&theme=dark&perline=5" width="560">
-</picture>
+<img src="https://skillicons.dev/icons?i=py" width="52" height="52" alt="Python">
+<img src="https://skillicons.dev/icons?i=ts" width="52" height="52" alt="TypeScript">
+<img src="https://skillicons.dev/icons?i=react" width="52" height="52" alt="React">
+<img src="https://skillicons.dev/icons?i=nextjs" width="52" height="52" alt="Next.js">
+<img src="https://skillicons.dev/icons?i=fastapi" width="52" height="52" alt="FastAPI">
+<img src="https://skillicons.dev/icons?i=nodejs" width="52" height="52" alt="Node.js">
+<img src="https://skillicons.dev/icons?i=postgres" width="52" height="52" alt="PostgreSQL">
+<img src="https://skillicons.dev/icons?i=docker" width="52" height="52" alt="Docker">
+<img src="https://skillicons.dev/icons?i=git" width="52" height="52" alt="Git">
+<img src="https://skillicons.dev/icons?i=tailwind" width="52" height="52" alt="Tailwind CSS">
 </div>
 
 <br/>
